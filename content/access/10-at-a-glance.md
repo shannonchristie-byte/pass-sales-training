@@ -2,7 +2,7 @@ slug: access-at-a-glance
 title: Access to HE at a glance
 service: access
 position: 10
-source: Access courses sales policy (Google Doc), 29 Oct 2026
+source: Access courses sales policy (Google Doc, last changed 25 Nov 2026), 7 Dec 2026
 ---
 An **Access to Higher Education (A2HE) Diploma** is an alternative route onto university degree courses, designed for adults as an alternative to A Levels. Each diploma is tailored to a pathway towards a particular career. It's sold through **Pass Learn**.
 

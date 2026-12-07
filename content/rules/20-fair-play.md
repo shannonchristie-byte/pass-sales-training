@@ -2,7 +2,7 @@ slug: rules-fair-play
 title: Fair play: whose lead, whose stars
 section: rules
 position: 20
-source: Sales fair play and Sales process and policy 25/02/2026 (Google Docs), 29 Oct 2026
+source: Sales fair play (Google Doc, last changed 10 Nov 2025) and Sales process and policy 25/02/2026 (Google Doc, last changed 30 Oct 2026), checked 7 Dec 2026
 ---
 We're one team working for the biggest team total, because the team targets make the biggest difference to everyone's bonus. Treat other people and their stars the way you'd want to be treated if it were the other way round.
 

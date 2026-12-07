@@ -1,0 +1,594 @@
+{
+  "copiedOn": "2026-12-07",
+  "services": [
+    {
+      "key": "pfs",
+      "name": "PFS",
+      "note": "",
+      "columns": [
+        "Exam only",
+        "Course only",
+        "Bundle",
+        "Double double",
+        "Resits",
+        "TQUK fast track"
+      ],
+      "rows": [
+        {
+          "label": "No discount — in full / Klarna / Clearpay",
+          "cells": [
+            1,
+            4,
+            5,
+            10,
+            1,
+            0.5
+          ]
+        },
+        {
+          "label": "10% discount off course — in full / Klarna / Clearpay",
+          "cells": [
+            null,
+            3.5,
+            4.5,
+            9,
+            null,
+            0.5
+          ]
+        },
+        {
+          "label": "Discounted to £99",
+          "cells": [
+            null,
+            2,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Discounted to £49",
+          "cells": [
+            null,
+            1,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ]
+    },
+    {
+      "key": "pmg",
+      "name": "PMG",
+      "note": "",
+      "columns": [
+        "Exam only",
+        "Course only",
+        "Bundle",
+        "Double double"
+      ],
+      "rows": [
+        {
+          "label": "No discount — in full / Klarna / Clearpay",
+          "cells": [
+            1,
+            4,
+            5,
+            10
+          ]
+        },
+        {
+          "label": "10% discount off course — in full / Klarna / Clearpay",
+          "cells": [
+            null,
+            3.5,
+            4.5,
+            9
+          ]
+        },
+        {
+          "label": "Discounted to £99",
+          "cells": [
+            null,
+            2,
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Discounted to £49",
+          "cells": [
+            null,
+            1,
+            null,
+            null
+          ]
+        }
+      ]
+    },
+    {
+      "key": "astar",
+      "name": "A Star",
+      "note": "",
+      "columns": [
+        "Exam only",
+        "Course only",
+        "Complete bundle",
+        "Budget bundle",
+        "3 × complete bundles",
+        "3 × budget bundles",
+        "Fast track"
+      ],
+      "rows": [
+        {
+          "label": "No discount — in full / Klarna / Clearpay",
+          "cells": [
+            0.5,
+            2,
+            3.5,
+            2.5,
+            10.5,
+            7.5,
+            0.5
+          ]
+        },
+        {
+          "label": "10% discount off course — in full / Klarna / Clearpay",
+          "cells": [
+            null,
+            1.5,
+            3,
+            2,
+            9,
+            6,
+            null
+          ]
+        },
+        {
+          "label": "1 course free (when all 3 bundles are purchased)",
+          "cells": [
+            null,
+            null,
+            null,
+            null,
+            8.5,
+            5.5,
+            null
+          ]
+        },
+        {
+          "label": "Discounted to £99",
+          "cells": [
+            null,
+            1,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Discounted to £49",
+          "cells": [
+            null,
+            0.5,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ]
+    },
+    {
+      "key": "passlearn",
+      "name": "Pass Learn",
+      "note": "Partially used as a payment method halves the stars.",
+      "columns": [
+        "A Level exam only",
+        "A Level course only",
+        "A Level bundle",
+        "A Level practical / coursework add-on",
+        "Predicted grade add-on",
+        "GCSE exam only",
+        "GCSE course only",
+        "GCSE bundle",
+        "Access to HE"
+      ],
+      "rows": [
+        {
+          "label": "No discount — in full / Klarna / Clearpay",
+          "cells": [
+            1,
+            4,
+            5,
+            1,
+            0.5,
+            1,
+            4,
+            5,
+            12
+          ]
+        },
+        {
+          "label": "10% discount off course — in full / Klarna / Clearpay",
+          "cells": [
+            null,
+            3.5,
+            4.5,
+            null,
+            null,
+            null,
+            3.5,
+            4.5,
+            10
+          ]
+        },
+        {
+          "label": "Discounted to £99",
+          "cells": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            2,
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Discounted to £49",
+          "cells": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            1,
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Discounted to £999 (Access to HE only)",
+          "cells": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "key": "mme",
+      "name": "MME",
+      "note": "The “every £250 on top” column is an extra star each time, on top of the figure to its left.",
+      "columns": [
+        "Products totalling under £50",
+        "Products over £50",
+        "Every £250 on top"
+      ],
+      "rows": [
+        {
+          "label": "Full price — no discount available",
+          "cells": [
+            0.5,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extras",
+      "name": "Extras",
+      "note": "Reviews only count when the review names the person. An unnamed one belongs to nobody, so it counts for nobody. There is no minimum, and a bad one takes stars off — enough of them can take somebody under Target 1.",
+      "columns": [
+        "Get into Uni referral",
+        "Named 5★ review",
+        "Named 4★ review",
+        "Named 3★ review",
+        "Named 2★ review",
+        "Named 1★ review"
+      ],
+      "rows": [
+        {
+          "label": "Stars",
+          "cells": [
+            0.5,
+            2,
+            0,
+            -1,
+            -2,
+            -3
+          ]
+        }
+      ]
+    }
+  ],
+  "multipliers": {
+    "weekend": 1.5,
+    "bankHoliday": 2
+  },
+  "discounts": [
+    {
+      "site": "PFS",
+      "starsNote": "A 10% code drops a course from 4 stars to 3.5, a bundle from 5 to 4.5 and a double double from 10 to 9.",
+      "groups": [
+        {
+          "label": "Funded",
+          "codes": [
+            {
+              "code": "fsfunded1!",
+              "means": "1 subject funded"
+            },
+            {
+              "code": "fsfunded2!",
+              "means": "2 subjects funded"
+            }
+          ]
+        },
+        {
+          "label": "10% off the course",
+          "codes": [
+            {
+              "code": "ml1bundle10",
+              "means": "Maths Level 1"
+            },
+            {
+              "code": "ml2bundle10",
+              "means": "Maths Level 2"
+            },
+            {
+              "code": "el1bundle10",
+              "means": "English Level 1"
+            },
+            {
+              "code": "el2bundle10",
+              "means": "English Level 2"
+            }
+          ]
+        },
+        {
+          "label": "5% off — conditions attached",
+          "codes": [
+            {
+              "code": "courseexam5off",
+              "means": "5% off the full basket. Only when the exam is within a month.",
+              "caution": true
+            },
+            {
+              "code": "double5off",
+              "means": "5% off the full basket. Only on double doubles.",
+              "caution": true
+            },
+            {
+              "code": "fsexam5off",
+              "means": "5% off an exam-only booking. Only when the exam is within a month.",
+              "caution": true
+            }
+          ]
+        },
+        {
+          "label": "Reserve prices",
+          "codes": [
+            {
+              "code": "99course!",
+              "means": "Makes the course £99"
+            },
+            {
+              "code": "49course!",
+              "means": "Makes the course £49"
+            }
+          ]
+        }
+      ],
+      "footnote": "One code per bundle in the basket, not one for the order. A Level 2 double double needs both ml2bundle10 and el2bundle10. A Level 1 maths bundle with a Level 2 English bundle needs both ml1bundle10 and el2bundle10."
+    },
+    {
+      "site": "A Star",
+      "starsNote": "A 10% code drops a complete bundle from 3.5 stars to 3, and a budget bundle from 2.5 to 2.",
+      "groups": [
+        {
+          "label": "10% off the course — budget",
+          "codes": [
+            {
+              "code": "mathsbudget10",
+              "means": "Maths"
+            },
+            {
+              "code": "englishbudget10",
+              "means": "English"
+            },
+            {
+              "code": "sciencebudget10",
+              "means": "Combined science"
+            },
+            {
+              "code": "biologybudget10",
+              "means": "Biology"
+            }
+          ]
+        },
+        {
+          "label": "10% off the course — complete",
+          "codes": [
+            {
+              "code": "mathscomplete10",
+              "means": "Maths"
+            },
+            {
+              "code": "englishcomplete10",
+              "means": "English"
+            },
+            {
+              "code": "sciencecomplete10",
+              "means": "Combined science"
+            },
+            {
+              "code": "biologycomplete10",
+              "means": "Biology"
+            }
+          ]
+        },
+        {
+          "label": "Fast track",
+          "codes": [
+            {
+              "code": "freefasttrack",
+              "means": "Free"
+            },
+            {
+              "code": "halfpricefasttrack",
+              "means": "Half price"
+            },
+            {
+              "code": "fasttrack49",
+              "means": "£49"
+            },
+            {
+              "code": "2fasttrack49",
+              "means": "£49, two of them"
+            },
+            {
+              "code": "3fasttrack49",
+              "means": "£49, three of them"
+            }
+          ]
+        },
+        {
+          "label": "A course free",
+          "codes": [
+            {
+              "code": "1freecourse",
+              "means": "Only when three subjects — course and exam — are being bought together.",
+              "caution": true
+            },
+            {
+              "code": "bestpracticefreecourse",
+              "means": "Must be used if they say they are from Best Practice. Only when three courses and exams are bought together.",
+              "caution": true
+            }
+          ]
+        },
+        {
+          "label": "Reserve prices",
+          "codes": [
+            {
+              "code": "99course!",
+              "means": "Makes the course £99"
+            },
+            {
+              "code": "49course!",
+              "means": "Makes the course £49"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "site": "PMG",
+      "starsNote": "A 10% code drops a course from 4 stars to 3.5, and a bundle from 5 to 4.5.",
+      "groups": [
+        {
+          "label": "Codes",
+          "codes": [
+            {
+              "code": "gcse10!",
+              "means": "10% off the course part of a course-only or a bundle, however many are in the basket"
+            },
+            {
+              "code": "99course!",
+              "means": "Makes the course £99"
+            },
+            {
+              "code": "49course!",
+              "means": "Makes the course £49"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "site": "Pass Learn",
+      "starsNote": "A 10% code drops a course from 4 stars to 3.5, and a bundle from 5 to 4.5.",
+      "groups": [
+        {
+          "label": "Codes",
+          "codes": [
+            {
+              "code": "gcse10!",
+              "means": "10% off the course part, however many are in the basket"
+            },
+            {
+              "code": "alevel10!",
+              "means": "10% off the course part, however many are in the basket"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "site": "Pass Learn — Access to HE",
+      "starsNote": "Access to HE is 12 stars at full price, 10 with a 10% code, and 8 at the £999 reserve.",
+      "groups": [
+        {
+          "label": "10% off, by pathway",
+          "codes": [
+            {
+              "code": "nursing10!",
+              "means": "Nursing"
+            },
+            {
+              "code": "health10!",
+              "means": "Health"
+            },
+            {
+              "code": "midwifery10!",
+              "means": "Midwifery"
+            },
+            {
+              "code": "education10!",
+              "means": "Education"
+            },
+            {
+              "code": "zoology10!",
+              "means": "Zoology"
+            },
+            {
+              "code": "childdev10!",
+              "means": "Child development"
+            },
+            {
+              "code": "psychology10!",
+              "means": "Psychology"
+            }
+          ]
+        },
+        {
+          "label": "Reserve price",
+          "codes": [
+            {
+              "code": "diploma999!",
+              "means": "Makes the diploma £999"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

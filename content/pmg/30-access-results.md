@@ -2,7 +2,7 @@ slug: pmg-access-results
 title: Access arrangements and results
 service: pmg
 position: 30
-source: PMG sales processes and policies 10.12.24 (Google Doc, confirmed current 28 Oct 2026), 29 Oct 2026
+source: PMG sales processes and policies 10.12.24 (Google Doc, last changed 24 Nov 2026), checked 7 Dec 2026
 ---
 ## Access arrangements
 
@@ -14,7 +14,7 @@ source: PMG sales processes and policies 10.12.24 (Google Doc, confirmed current
 - Most centres need a **JCQ Form 8**, filled in by a SENCo (special educational needs coordinator) or a specialist assessor at a school or college.
 - **The exam price doesn't include access arrangement fees.** These are charged by the centre, not us, usually **£100 to £150 per arrangement**. Admin invoices once a suitable centre has been found and the fee is known. We can show them the evidence of the charge.
 
-> **To check:** the doc gives a cut-off of "around mid September for November 2025". What are the cut-offs for the coming series?
+> **To check:** the doc gives a cut-off of "around mid September for November 2025", and says access arrangements can still be applied for May 2026. What are the cut-offs for the coming series?
 
 ## Results
 

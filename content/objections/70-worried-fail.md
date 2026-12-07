@@ -2,13 +2,13 @@ slug: objection-worried-fail
 title: "I'm worried I'll fail" or "It sounds too hard"
 section: objections
 position: 70
-source: Objection handling draft (plan doc, 28 Oct 2026), from the PFS and Access sales policies
+source: Objection handling draft (plan doc, 28 Oct 2026), from the PFS and Access sales policies; free resit from the PFS website, 7 Dec 2026
 ---
 ## Lines to use
 
 > "Our success rate is 93%, and the course tells you when you're exam ready."
 
-> "There are plenty of full mock papers. Maths Level 2 has 60. The premium bundle also includes a free resit."
+> "There are plenty of full mock papers. Maths Level 2 has 60. The course and exam bundle also includes a free resit."
 
 For Access to HE:
 

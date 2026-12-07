@@ -2,9 +2,13 @@ slug: alevel-courses
 title: The courses
 service: alevel
 position: 40
-source: Pass A Level process and policy (Google Doc), 29 Oct 2026
+source: Pass A Level process and policy (Google Doc, last changed 28 Aug 2026) and Shannon's notes, 7 Dec 2026
 ---
 Online courses with 24/7 access, at the learner's own pace, containing everything needed to pass. We recommend **around 150 hours of study per subject**. Access lasts **one year**.
+
+The course can be bought on its own, or with the exam as the **course and exam bundle**, which is cheaper than buying the two separately. Only course buyers can add UCAS predicted grades. Prices are on [Prices and payment](#/kb/p?slug=alevel-prices).
+
+> **To check:** the policy doc says around 150 hours per subject, but the Pass Learn A Level pages say 300 hours (Alex, 12 Aug 2026). Agree one figure for sales.
 
 ## Courses we offer
 

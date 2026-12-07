@@ -7,7 +7,11 @@
     {
       "key": "equivalent",
       "question": "One Access to HE Diploma is academically equivalent to what?",
-      "options": ["One A Level", "3 A Levels, in UCAS tariff points", "A degree"],
+      "options": [
+        "One A Level",
+        "3 A Levels, in UCAS tariff points",
+        "A degree"
+      ],
       "answer": 1,
       "explanation": "One diploma is academically equivalent to 3 A Levels in UCAS tariff points. It's not the same as A Levels.",
       "page": "access-at-a-glance"
@@ -27,7 +31,11 @@
     {
       "key": "regulator",
       "question": "Who regulates the Access to HE Diploma?",
-      "options": ["Ofqual", "The QAA, through Open Awards", "Pearson"],
+      "options": [
+        "Ofqual",
+        "The QAA, through Open Awards",
+        "Pearson"
+      ],
       "answer": 1,
       "explanation": "It's regulated by the QAA (the Access equivalent of Ofqual) through Open Awards, our awarding body.",
       "page": "access-at-a-glance"
@@ -35,7 +43,11 @@
     {
       "key": "scotland",
       "question": "Where isn't the diploma useful?",
-      "options": ["Scotland", "Wales", "Northern Ireland"],
+      "options": [
+        "Scotland",
+        "Wales",
+        "Northern Ireland"
+      ],
       "answer": 0,
       "explanation": "The QAA scheme covers England, Wales and Northern Ireland, so it's not useful in Scotland.",
       "page": "access-at-a-glance"
@@ -55,7 +67,11 @@
     {
       "key": "hours",
       "question": "Roughly how many hours of study does the diploma take?",
-      "options": ["About 100", "About 600", "About 1,500"],
+      "options": [
+        "About 100",
+        "About 600",
+        "About 1,500"
+      ],
       "answer": 1,
       "explanation": "It's essentially the equivalent of 3 A Levels: around 600 hours of study. Be honest about this.",
       "page": "access-at-a-glance"
@@ -63,7 +79,11 @@
     {
       "key": "price",
       "question": "What does a diploma cost, before any discount?",
-      "options": ["£999", "£1,199.20", "£1,500"],
+      "options": [
+        "£999",
+        "£1,199.20",
+        "£1,500"
+      ],
       "answer": 1,
       "explanation": "£1,199.20 for every diploma: normally £1,500, with the current 20% sale. There's nothing further to pay.",
       "page": "access-prices"
@@ -79,6 +99,30 @@
       "answer": 1,
       "explanation": "After the start date no refund is due, because we can't withdraw them and we've paid the fees. A rejected application is refunded.",
       "page": "access-prices"
+    },
+    {
+      "key": "application",
+      "question": "What happens after a learner buys a diploma?",
+      "options": [
+        "They are registered with Open Awards straight away",
+        "They fill in an application form, and our admin team reviews it before they are accepted",
+        "Nothing until their start date"
+      ],
+      "answer": 1,
+      "explanation": "Buying does not guarantee acceptance. The learner completes an application form, and admin checks ID, ULN, prior qualifications, suitability and support needs. A rejected application is refunded.",
+      "page": "access-eligibility"
+    },
+    {
+      "key": "late-submission",
+      "question": "What happens if a learner submits a unit assignment late?",
+      "options": [
+        "It is not marked",
+        "The grade is capped at a pass",
+        "Nothing: there are no deadlines"
+      ],
+      "answer": 1,
+      "explanation": "A late submission is capped at a pass. Each unit has a time limit set by its credits: 30 days for 3 credits, 60 days for 6.",
+      "page": "access-how-it-works"
     }
   ]
 }

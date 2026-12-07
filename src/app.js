@@ -19,6 +19,7 @@ import { coachingRoutes } from './routes/coaching.js';
 import { performanceRoutes } from './routes/performance.js';
 import { courseRoutes } from './routes/courses.js';
 import { b2cFeed } from './b2c-feed.js';
+import { salesReference } from './sales-reference.js';
 
 const here = dirname(fileURLToPath(import.meta.url));
 
@@ -28,6 +29,7 @@ export function createApp({
   devLogin = devLoginEnabled(),
   redeem = redeemWithB2C,
   feed = b2cFeed(config),
+  reference = salesReference(config),
   askModel,
   quiet = false,
 } = {}) {
@@ -53,7 +55,7 @@ export function createApp({
   app.use('/api/auth', authApi(db, { config, devLogin }));
   app.use('/api/people', peopleRoutes(db, { feed }));
   app.use('/api/training', trainingRoutes(db));
-  app.use('/api/knowledge', knowledgeRoutes(db, askModel ? { askModel } : {}));
+  app.use('/api/knowledge', knowledgeRoutes(db, { ...(askModel ? { askModel } : {}), reference }));
   app.use('/api/coaching', coachingRoutes(db));
   app.use('/api/performance', performanceRoutes(db, { feed }));
   app.use('/api/courses', courseRoutes(db));

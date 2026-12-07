@@ -91,6 +91,34 @@
       "answer": 1,
       "explanation": "Handle it professionally, assuming an innocent mistake. Slack Shannon discreetly, and don't talk about it openly in the office.",
       "page": "rules-fair-play"
+    },
+    {
+      "key": "vqa-results",
+      "question": "How long should you tell a learner VQA (formerly TQUK) results take?",
+      "options": ["Same day", "2 to 6 working days", "10 working days", "Up to 32 working days"],
+      "answer": 1,
+      "explanation": "Tell learners VQA (formerly TQUK) results take 2 to 6 working days.",
+      "page": "rules-sales-rules"
+    },
+    {
+      "key": "ways-to-buy",
+      "question": "What can a PFS or A Star learner buy now?",
+      "options": [
+        "Exam only, a basic bundle or a premium bundle",
+        "Exam only, course only, or the course and exam bundle",
+        "Only the course and exam bundle"
+      ],
+      "answer": 1,
+      "explanation": "Since 18 Nov 2026 basic and premium (A Star: budget and complete) are gone. There are three ways to buy: exam only, course only, or the course and exam bundle.",
+      "page": "rules-sales-rules"
+    },
+    {
+      "key": "free-resit",
+      "question": "On PFS, which option includes a free resit?",
+      "options": ["Exam only", "Course only", "The course and exam bundle", "None of them"],
+      "answer": 2,
+      "explanation": "On PFS, only the course and exam bundle includes a free resit.",
+      "page": "rules-sales-rules"
     }
   ]
 }

@@ -2,7 +2,7 @@ slug: scripts-pfs-contact
 title: PFS contact form and callback requests
 section: scripts
 position: 90
-source: Call leads explained / scripts (Google Doc), 29 Oct 2026
+source: Call leads explained / scripts (Google Doc), 29 Oct 2026. Updated 7 Dec 2026 for the VQA name and the end of basic and premium bundles
 ---
 For the PFS main contact form, callback requests, free test requests and "find a centre" forms. It's the standard PFS sales call.
 
@@ -22,7 +22,7 @@ For the PFS main contact form, callback requests, free test requests and "find a
 
 > "From everything we've discussed, the best thing for you is our course and exam bundle, which gives you everything you need."
 
-> "The full premium course is online, so you can use it anywhere, 24/7, as quickly or slowly as you like, around your other commitments."
+> "The full course is online, so you can use it anywhere, 24/7, as quickly or slowly as you like, around your other commitments."
 
 - It starts with a **Subject Knowledge Assessment**, a mini test showing which topics they're stronger and weaker on, to plan their revision.
 - **Revise:** videos of an expert tutor explaining the key terms, the knowledge and how to apply it to exam questions.
@@ -38,7 +38,7 @@ For the PFS main contact form, callback requests, free test requests and "find a
 
 Results depend on the invigilation:
 
-- **Automated** (VQA (TQUK)): a secure online portal, recorded, with results in 2 to 6 working days
+- **Automated** (VQA (formerly TQUK)): a secure online portal, recorded, with results in 2 to 6 working days
 - **Human** (Open Awards): over Zoom, with results in 6 to 16 working days
 
 > "Do you have any questions about the course or the exam?"
@@ -47,17 +47,17 @@ Answer anything they're unsure about, and stress how much support they'll get fr
 
 ## 5. The value of the bundle
 
-> "Like I mentioned, the bundle is the best option. Bought separately, the course and exam would come to more. With the bundle you get the full premium course and the exam for less, and the premium bundle includes a free resit, so if anything goes wrong on the day you have a safety net and don't pay again."
+> "Like I mentioned, the bundle is the best option. Bought separately, the course and exam would come to more. With the bundle you get the full course for 12 months and the exam for less, and it includes a free resit, so if anything goes wrong on the day you have a safety net and don't pay again."
 
 Use today's prices from [PFS prices](#/kb/p?slug=pfs-prices).
 
-> **To check:** the doc says "the course on its own is £355 and the exams are £269, so around £600 or more separately". Confirm which figures to quote.
+> **To check:** this line says the bundle costs less than buying the course and exam separately. On the PFS doc's figures and the website (7 Dec 2026), the bundle costs the same as the two bought separately; the free resit is the extra value. Confirm the wording before using "for less".
 
 ## 6. Close
 
 > "Moving forward, it's just a case of getting you registered. The day you register, you get the course, so you can start revising today. The exam is on book now, choose the date later, so it's ready whenever you are. Shall we get you started today?"
 
-If they object, use your options: the basic bundle, 10% off the course, payment plans. See [Objection handling](#/kb/s?key=objections).
+If they object, use your options: an exam date further ahead, 10% off the course, payment plans. See [Objection handling](#/kb/s?key=objections).
 
 ## 7. Confirm and take payment
 

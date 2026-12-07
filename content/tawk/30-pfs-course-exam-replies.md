@@ -2,7 +2,7 @@ slug: tawk-pfs-course-exams
 title: PFS course and exam replies
 section: tawk
 position: 30
-source: Tawk response hint sheet (Google Doc), 29 Oct 2026
+source: Tawk response hint sheet (Google Doc), 29 Oct 2026. Updated 7 Dec 2026 for the VQA name and the end of basic and premium bundles
 ---
 Ready replies for questions about the PFS course and exams. The full detail is on [The courses](#/kb/p?slug=pfs-courses) and [Exams and exam boards](#/kb/p?slug=pfs-exams).
 
@@ -42,13 +42,13 @@ Video to share: [SLC explained](https://www.youtube.com/watch?v=VCOVV449J7g)
 
 ## Exam boards
 
-> We use two major exam boards, TQUK and Open Awards. Both are Ofqual regulated, so they're equivalent to a GCSE and guaranteed to be recognised.
+> We use two major exam boards, VQA (formerly TQUK) and Open Awards. Both are Ofqual regulated, so they're equivalent to a GCSE and guaranteed to be recognised.
 >
-> **TQUK (automated invigilation), our recommended board:** the exam board sends you the details to sign in to their website on exam day. There are a few checks first, then you complete your exam on screen. Results take 2 to 6 working days.
+> **VQA (automated invigilation), our recommended board:** the exam board sends you the details to sign in to their website on exam day. There are a few checks first, then you complete your exam on screen. Results take 2 to 6 working days.
 >
 > **Open Awards (human invigilation):** on exam day you're sent a link to a Zoom call with an invigilator, who sets you up and stays throughout to make sure it's in exam conditions. Results take up to 16 working days.
 
-> **To check:** the hint sheet names two boards and gives TQUK results as 2 to 6 working days. The PFS policy also offers City and Guilds and gives TQUK results as 1 to 6 working days. Confirm which figures to give on chat.
+> **To check:** the hint sheet names two boards and gives VQA results as 2 to 6 working days. The PFS policy also offers City and Guilds and gives VQA results as 1 to 6 working days. Confirm which figures to give on chat.
 
 ## Is it recognised?
 

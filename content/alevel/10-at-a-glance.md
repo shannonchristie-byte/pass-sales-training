@@ -2,9 +2,24 @@ slug: alevel-at-a-glance
 title: Pass A Level at a glance
 service: alevel
 position: 10
-source: Pass A Level process and policy (Google Doc), 29 Oct 2026
+source: Pass A Level process and policy (Google Doc, last changed 28 Aug 2026), Shannon's notes and learned.md (23 Nov 2026), 7 Dec 2026
 ---
 **All A Levels are now booked through the Pass Learn site:** [passlearn.co.uk/online-a-levels/exams](https://passlearn.co.uk/online-a-levels/exams/).
+
+## Three ways to buy
+
+A Levels (like GCSEs) are sold three ways, per subject:
+
+- **Exam only:** we book them in at an exam centre.
+- **Course only:** our online course, to revise.
+- **Course and exam together:** cheaper than buying the two separately. This is the option to recommend for most learners.
+
+**Add-ons:**
+
+- **Practicals** for Biology, Chemistry and Physics (and coursework for the coursework subjects). See [Coursework, practicals, access and UCAS](#/kb/p?slug=alevel-coursework-practicals).
+- **UCAS predicted grades and academic reference.** Only with the course: it can't be added to an exam-only booking.
+
+Prices for each are on [Prices and payment](#/kb/p?slug=alevel-prices).
 
 ## Key selling points
 
@@ -43,7 +58,7 @@ Not everyone needs A Levels to get into university. If the caller's real goal is
 ## Contact details for learners
 
 - Email: [support@passlearn.co.uk](mailto:support@passlearn.co.uk)
-- Phone: 020 4634 1407 (Monday to Friday 08:45 to 20:00, Saturday 09:30 to 16:00)
+- Phone: 020 4634 1407 (Monday to Friday 08:45 to 20:30, Saturday and Sunday 09:30 to 16:00)
 
 ## Can't get to an exam centre?
 

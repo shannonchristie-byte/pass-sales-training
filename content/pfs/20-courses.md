@@ -2,7 +2,7 @@ slug: pfs-courses
 title: The courses
 service: pfs
 position: 20
-source: PFS sales process and policies (Google Doc), 29 Oct 2026
+source: PFS sales process and policies (Google Doc, last changed 23 Nov 2026), 7 Dec 2026. Course access checked on passfunctionalskills.co.uk, 7 Dec 2026
 ---
 Online maths and English courses, open 24/7 straight after registration. There are interactive demos to share: [maths demo](https://app.supademo.com/demo/cmd37vg3i3kl9c4kjjvwlgdl3?step=2) and [English demo](https://app.supademo.com/demo/cmdihed1n02akyq0i2oe75p47).
 
@@ -11,7 +11,7 @@ Online maths and English courses, open 24/7 straight after registration. There a
 - We recommend **around 50 hours of study**, at the learner's own pace. It's a guide, not a requirement.
 - A **complete course**, with no need for other revision materials or tutoring.
 - A **93% success rate** when the course is completed.
-- **Access lasts 12 months** with the premium bundle or course only, and **3 months** with the basic bundle.
+- **Access lasts 12 months**, with course only or with the course and exam bundle.
 
 ## How the course works
 
@@ -29,8 +29,8 @@ Online maths and English courses, open 24/7 straight after registration. There a
 
 | Course | Full mock papers |
 | --- | --- |
-| Maths Level 2 | 60: 40 for specific exam boards (VQA (TQUK), Open Awards, City and Guilds, NCFE, Edexcel, VTCT) and 20 general |
-| English Level 2 | 39, all for specific exam boards (VQA (TQUK), Open Awards, City and Guilds, Edexcel, NCFE, VTCT) |
+| Maths Level 2 | 60: 40 for specific exam boards (VQA (formerly TQUK), Open Awards, City and Guilds, NCFE, Edexcel, VTCT) and 20 general |
+| English Level 2 | 39, all for specific exam boards (VQA, Open Awards, City and Guilds, Edexcel, NCFE, VTCT) |
 | Maths Level 1 | 30 |
 | English Level 1 | 12 |
 

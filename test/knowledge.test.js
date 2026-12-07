@@ -67,7 +67,7 @@ test('everyone reads every page and can search', async () => {
 
     const page = await t.call('/api/knowledge/pages/pfs-prices', { as: exec.token });
     assert.equal(page.status, 200);
-    assert.match((await page.json()).page.body, /£499\.20/);
+    assert.match((await page.json()).page.body, /£399\.20/);
 
     const found = await (await t.call('/api/knowledge/search?q=payl8r', { as: exec.token })).json();
     assert.ok(found.results.some((r) => r.slug === 'pfs-payment'));

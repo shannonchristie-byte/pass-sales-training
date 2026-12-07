@@ -7,7 +7,12 @@
     {
       "key": "level-2",
       "question": "Functional Skills Level 2 is equivalent to which GCSE grade?",
-      "options": ["Grade 3 (D)", "Grade 4 (C)", "Grade 6", "Grade 9"],
+      "options": [
+        "Grade 3 (D)",
+        "Grade 4 (C)",
+        "Grade 6",
+        "Grade 9"
+      ],
       "answer": 1,
       "explanation": "Level 2 is equivalent to a GCSE grade C, or grade 4 on the new scale.",
       "page": "pfs-at-a-glance"
@@ -27,10 +32,14 @@
     },
     {
       "key": "board",
-      "question": "Which exam board do we strongly advise?",
-      "options": ["Open Awards", "City and Guilds", "VQA (TQUK)"],
+      "question": "Which exam board do we strongly advise? Our boards are Open Awards, VQA (formerly TQUK) and City and Guilds.",
+      "options": [
+        "Open Awards",
+        "City and Guilds",
+        "VQA"
+      ],
       "answer": 2,
-      "explanation": "Strongly advise VQA (TQUK), our main board, with the fastest results. Open Awards, and City and Guilds if needed, are also offered.",
+      "explanation": "Strongly advise VQA, our main board, with the fastest results. Open Awards, and City and Guilds if needed, are also offered.",
       "page": "pfs-exams"
     },
     {
@@ -85,18 +94,79 @@
     {
       "key": "letter",
       "question": "What does a provider letter cost a learner under time pressure who books with us?",
-      "options": ["£25", "Nothing: it's free", "£50"],
+      "options": [
+        "£25",
+        "Nothing: it's free",
+        "£50"
+      ],
       "answer": 1,
       "explanation": "Provider letters are free for anyone under time pressure who books with us.",
       "page": "pfs-access-resits"
     },
     {
       "key": "premium-price",
-      "question": "What is the full price of a Level 2 premium bundle, booked now with the date chosen later?",
-      "options": ["£399.20", "£441.60", "£499.20", "£553.00"],
-      "answer": 2,
-      "explanation": "£499.20 per subject, which can be discounted to £470.80 with 10% off the course part.",
+      "question": "What is the full price of a Level 2 course and exam bundle, booked now with the date chosen later?",
+      "options": [
+        "£399.20",
+        "£341.60",
+        "£499.20",
+        "£553.00"
+      ],
+      "answer": 0,
+      "explanation": "£399.20 per subject, which can be discounted to £380.80 with 10% off the course part. Basic and premium bundles were scrapped on 18 November 2026.",
       "page": "pfs-prices"
+    },
+    {
+      "key": "ways-to-buy",
+      "question": "Since 18 November 2026, which ways can a learner buy PFS?",
+      "options": [
+        "Basic bundle, premium bundle or exam only",
+        "Exam only, course only, or the course and exam bundle",
+        "Premium bundle only",
+        "Course only or exam only, never together"
+      ],
+      "answer": 1,
+      "explanation": "There are three ways to buy: exam only, course only, and the course and exam bundle. The basic and premium bundles have gone.",
+      "page": "pfs-what-we-offer"
+    },
+    {
+      "key": "bundle-resit",
+      "question": "What comes with the course and exam bundle that exam only doesn't include?",
+      "options": [
+        "3 months' course access and no resit",
+        "12 months' course access and one free resit",
+        "A tutor for 12 months",
+        "Nothing: they're the same"
+      ],
+      "answer": 1,
+      "explanation": "The bundle includes the full course for 12 months, the exam and one free resit (the whole exam for maths, one component for English).",
+      "page": "pfs-what-we-offer"
+    },
+    {
+      "key": "funded-basket",
+      "question": "How do you put a funded booking for one subject through?",
+      "options": [
+        "Add the bundle and use ml2bundle10",
+        "Add the course and exam separately, exam on book now, choose the date later, and use fsfunded1!",
+        "Add the course only and use 99course!",
+        "Add the exam with a chosen date and use fsfunded2!"
+      ],
+      "answer": 1,
+      "explanation": "Add the course and exam to the basket separately, with the exam on book now, choose the date later, then enter fsfunded1! (fsfunded2! for two subjects).",
+      "page": "pfs-funded"
+    },
+    {
+      "key": "bundle-codes",
+      "question": "A learner is buying a Level 2 maths and English double double with 10% off the course. Which codes do you use?",
+      "options": [
+        "ml2bundle10 only",
+        "courseexam5off",
+        "ml2bundle10 and el2bundle10",
+        "double5off and fsfunded2!"
+      ],
+      "answer": 2,
+      "explanation": "One code per bundle in the basket: ml2bundle10 and el2bundle10. The basic and premium codes stopped working on 18 November 2026.",
+      "page": "pfs-discounts"
     }
   ]
 }

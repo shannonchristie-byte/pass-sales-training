@@ -2,7 +2,7 @@ slug: scripts-funded
 title: Funded course calls (free FS course submissions)
 section: scripts
 position: 20
-source: Call leads explained / scripts (Google Doc), 29 Oct 2026
+source: Call leads explained / scripts (Google Doc), 29 Oct 2026. Updated 7 Dec 2026 for the end of basic and premium bundles, with prices from PFS sales process and policies (Google Doc, last changed 23 Nov 2026) and passfunctionalskills.co.uk
 ---
 Policy behind this call: [Funded courses](#/kb/p?slug=pfs-funded). Prices: [PFS prices](#/kb/p?slug=pfs-prices).
 
@@ -18,9 +18,7 @@ Reassure them it's definitely something we can help with.
 
 ## 3. Explain the course
 
-> "The course is normally £355 without our current 20% off, and that's what we look to cover if you qualify."
-
-> **To check:** £355 here, but the PFS doc says the course is about £284. Which should the script use?
+> "The course is normally £230, or £184 with our current 20% off, and that's what we look to cover if you qualify."
 
 It includes:
 
@@ -49,7 +47,7 @@ It includes:
 
 **If they qualify:**
 
-> "Great, I'm more than happy to put you through for the funding. That means we pay the whole £284 the course currently costs, so you get full access to the premium revision course, and you just cover the exam cost."
+> "Great, I'm more than happy to put you through for the funding. That means we pay the whole £184 the course currently costs, so you get full access to the revision course for 12 months, and you just cover the exam cost."
 
 **If they don't:** explain why (funding goes to people not working, with children, on benefits and so on), reassure them we'll still help them get their qualification, and offer another route: a bundle or a payment plan.
 
@@ -61,10 +59,10 @@ Ask how that sounds and whether they have any questions.
 
 > "Would you like to get the exam paid off in full today, to get it out of the way?"
 
-If not, go down the payment plan route. If they ask to pay for the exam nearer the time: the funded course only comes as a bundle with the exam, so we can only set up the funding with an exam booking.
+If not, go down the payment plan route. If they ask to pay for the exam nearer the time: the funded course only comes with an exam booking, so we can only set up the funding when the exam is booked too.
 
 ## 7. Confirm and take payment
 
-> "Just to confirm, this is for your Ofqual-regulated Functional Skills (maths/English) Level 2. We're fully funding the premium course, and you're covering the exam. The course is available to start today, and the exam is on book now, choose the date later, so you only pick the date when you're ready."
+> "Just to confirm, this is for your Ofqual-regulated Functional Skills (maths/English) Level 2. We're fully funding the course, and you're covering the exam. The course is available to start today, and the exam is on book now, choose the date later, so you only pick the date when you're ready."
 
 Take card details. Tell them the order confirmation and terms and conditions will arrive within 15 minutes, and to call back if they don't.

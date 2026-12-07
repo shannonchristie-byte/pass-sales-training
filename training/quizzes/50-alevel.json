@@ -7,7 +7,11 @@
     {
       "key": "where",
       "question": "Where are all A Levels booked now?",
-      "options": ["The Pass A Level site", "The Pass Learn site", "By phone only"],
+      "options": [
+        "The Pass A Level site",
+        "The Pass Learn site",
+        "By phone only"
+      ],
       "answer": 1,
       "explanation": "All A Levels are now booked through the Pass Learn site.",
       "page": "alevel-at-a-glance"
@@ -51,7 +55,12 @@
     {
       "key": "maths-price",
       "question": "What does an exam-only A Level in maths, a science, psychology or sociology cost before late fees?",
-      "options": ["£487.20", "£527.20", "£679.20", "£703.20"],
+      "options": [
+        "£487.20",
+        "£527.20",
+        "£679.20",
+        "£703.20"
+      ],
       "answer": 1,
       "explanation": "£527.20, after the 20% sales plug-in and before any late fees, practicals or coursework.",
       "page": "alevel-prices"
@@ -59,7 +68,11 @@
     {
       "key": "partially",
       "question": "What happens to stars when a learner pays with Partial.ly?",
-      "options": ["Nothing changes", "They're doubled", "They're halved"],
+      "options": [
+        "Nothing changes",
+        "They're doubled",
+        "They're halved"
+      ],
       "answer": 2,
       "explanation": "Stars are halved with Partial.ly, which has a minimum spend of £999.",
       "page": "alevel-prices"
@@ -67,10 +80,62 @@
     {
       "key": "ucas",
       "question": "Who can buy UCAS predicted grades and an academic reference?",
-      "options": ["Anyone booking an exam", "Course buyers only", "Nobody: we don't offer it"],
+      "options": [
+        "Anyone booking an exam",
+        "Course buyers only",
+        "Nobody: we don't offer it"
+      ],
       "answer": 1,
       "explanation": "UCAS predicted grades and an academic reference are £50, for course buyers only.",
       "page": "alevel-prices"
+    },
+    {
+      "key": "three-ways",
+      "question": "What are the ways to buy an A Level?",
+      "options": [
+        "Basic or premium",
+        "Exam only, course only, or the course and exam together",
+        "Course and exam together only"
+      ],
+      "answer": 1,
+      "explanation": "Exam only, course only, or the course and exam together, which is cheaper than buying the two separately.",
+      "page": "alevel-at-a-glance"
+    },
+    {
+      "key": "predicted-exam-only",
+      "question": "Can a learner booking an exam only add UCAS predicted grades?",
+      "options": [
+        "Yes, as an add-on",
+        "No: predicted grades can only be bought with the course",
+        "Only for science subjects"
+      ],
+      "answer": 1,
+      "explanation": "Predicted grades are an add-on that can only be bought with the course.",
+      "page": "alevel-coursework-practicals"
+    },
+    {
+      "key": "practical-lab",
+      "question": "Where do A Level science practicals take place?",
+      "options": [
+        "At the same centre as the written papers, always",
+        "At home, online",
+        "At one of a small number of labs, usually not the centre for the written papers"
+      ],
+      "answer": 2,
+      "explanation": "Science practicals only run at a small number of labs, which are usually not where the written papers are sat. Never promise a lab or a centre.",
+      "page": "alevel-coursework-practicals"
+    },
+    {
+      "key": "provider-price",
+      "question": "What price do we quote a provider booking A Levels for its learners?",
+      "options": [
+        "The advertised Pass Learn sale price, with no provider discount",
+        "A 10% provider discount",
+        "A bulk price for a batch of exams"
+      ],
+      "answer": 0,
+      "explanation": "Providers are quoted the advertised Pass Learn price (the 20% sale price). There is no provider discount, and every exam is booked individually.",
+      "page": "alevel-exams"
     }
   ]
 }

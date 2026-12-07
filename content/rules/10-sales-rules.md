@@ -2,7 +2,7 @@ slug: rules-sales-rules
 title: The 6 sales rules
 section: rules
 position: 10
-source: Sales process and policy 25/02/2026 (Google Doc), plus later rules from #sales on Slack, 29 Oct 2026
+source: Sales process and policy 25/02/2026 (Google Doc, last changed 30 Oct 2026), later rules from #sales on Slack, the PFS website and the B2C Sales app's discount code list, 7 Dec 2026
 ---
 ## The 6 sales rules
 
@@ -26,7 +26,8 @@ How to find or create urgency, and how to offer discounts: [Urgency and discount
 | 30 Dec 2025 | **Never tell an A Star learner a result before it's released.** Learners usually can't book another attempt while waiting for results. |
 | 6 Aug 2026 | **Sales inbox:** if you open an email that isn't yours, mark it unread again. An email showing "draft" in red is still unanswered. |
 | 19 Jan 2026 | **Wrong subject booked:** put through a discounted exam for the price difference, then admin removes the wrong exam. |
-| 2 Oct 2026 | **TQUK results:** tell learners 2 to 6 working days. |
+| 2 Oct 2026 | **VQA (formerly TQUK) results:** tell learners 2 to 6 working days. |
+| 18 Nov 2026 | **PFS and A Star bundles:** basic and premium (A Star: budget and complete) are gone. There are three ways to buy: **exam only**, **course only**, or the **course and exam bundle**. On PFS, the free resit only comes with the bundle. Prices: [PFS](#/kb/p?slug=pfs-prices), [A Star](#/kb/p?slug=astar-prices). Codes: [PFS discounts](#/kb/p?slug=pfs-discounts), [A Star discounts](#/kb/p?slug=astar-discounts). |
 
 ## Other documents
 

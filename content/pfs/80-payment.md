@@ -2,7 +2,7 @@ slug: pfs-payment
 title: Payment options
 service: pfs
 position: 80
-source: PFS sales process and policies (Google Doc), 29 Oct 2026
+source: PFS sales process and policies (Google Doc, last changed 23 Nov 2026), 7 Dec 2026
 ---
 We take **debit cards, credit cards and American Express**.
 

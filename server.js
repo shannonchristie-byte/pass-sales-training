@@ -12,6 +12,7 @@ import { createApp } from './src/app.js';
 import { purgeExpired, handoffConfig, devLoginEnabled } from './src/auth.js';
 import { loadNewPages } from './src/content.js';
 import { loadTrainingContent } from './src/training-content.js';
+import { applyContentRefreshes } from './src/content-refresh.js';
 
 const PORT = Number(process.env.PORT) || 3100;
 const HOST = process.env.HOST || '127.0.0.1';
@@ -24,6 +25,10 @@ const added = loadNewPages(db);
 if (added) console.log(`  Added ${added} knowledge base page${added === 1 ? '' : 's'} from the content folder.`);
 const t = loadTrainingContent(db);
 if (t.stages + t.resources + t.questions) console.log(`  Added ${t.stages} plan stages, ${t.resources} training resources and ${t.questions} quiz questions from the training folder.`);
+
+for (const r of applyContentRefreshes(db)) {
+  console.log(`  Applied the content update ${r.key}: ${r.pages} pages, ${r.renamedPages} renamed pages, ${r.questions} quiz questions, ${r.courseItems} course items.`);
+}
 
 purgeExpired(db);
 setInterval(() => purgeExpired(db), 60 * 60 * 1000).unref();

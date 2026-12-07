@@ -2,11 +2,11 @@ slug: pfs-exams
 title: Exams and exam boards
 service: pfs
 position: 30
-source: PFS sales process and policies (Google Doc), 29 Oct 2026
+source: PFS sales process and policies (Google Doc, last changed 23 Nov 2026), 7 Dec 2026
 ---
 All our Functional Skills exams are online. There's no paper option. Exams run 365 days a year, 24 hours a day, at the most competitive price for a like-for-like service and with the quickest results.
 
-**Strongly advise VQA (TQUK)**, our main exam board. We also offer Open Awards, and City and Guilds if the learner needs it.
+**Strongly advise VQA (formerly TQUK)**, our main exam board. We also offer Open Awards, and City and Guilds if the learner needs it.
 
 ## Two ways to book an exam
 
@@ -15,7 +15,7 @@ All our Functional Skills exams are online. There's no paper option. Exams run 3
 
 ## The exam boards side by side
 
-| | VQA (TQUK) | Open Awards | City and Guilds |
+| | VQA | Open Awards | City and Guilds |
 | --- | --- | --- | --- |
 | Results | 1 to 6 working days (fastest) | 6 to 16 working days | Up to 32 working days |
 | Invigilation | Automated: recorded and reviewed afterwards, no human present | A human invigilator throughout | A human invigilator |
@@ -29,11 +29,12 @@ All our Functional Skills exams are online. There's no paper option. Exams run 3
 | Resits per cycle | 3, then wait for the next cycle or change board | Up to 5 | Up to 5 |
 | Certificate | Digital | Digital | |
 
-> **To check:** "Key selling points" says results can take just 2 working days. The funded comparison says "1 to 6 working days with OA", but that's the TQUK figure. The doc also once says the default is "Open Awards/VQA (TQUK)". Which board is the default, and what are the result times?
+> **To check:** "Key selling points" says results can take just 2 working days. The funded comparison says "1 to 6 working days with OA", but that's the VQA figure. The doc also once says the default is "Open Awards/VQA". Which board is the default, and what are the result times?
 
-## VQA (TQUK)
+## VQA
 
 - Online at home with an **automated invigilator**: the exam is recorded and reviewed afterwards.
+- The learner gets an email from exams@tquk.org with the link to the exam system. It doesn't come from us.
 - It runs in a secure web browser. The exams team sends full guidance on registration and is happy to help.
 - Results take **1 to 6 working days**, the fastest option, with a digital certificate.
 - There are only **3 exam papers in a cycle** before the next standardisation. Someone who has sat 3 times and still needs a resit waits for the next cycle or changes board.
@@ -51,13 +52,13 @@ All our Functional Skills exams are online. There's no paper option. Exams run 3
 
 **Maths:** one 2-hour exam (30 minutes without a calculator, 90 minutes with one). Pen and paper can be used for working, but anything to be marked must go on screen. Their own calculator, or the on-screen one. The pass mark is typically 50 to 60%.
 
-**English:** the same three components and timings as VQA (TQUK). A dictionary is allowed for reading only: a standard Oxford dictionary, not a thesaurus or bilingual one. The pass mark is around 55% for reading and writing, and 100% (10 out of 10) for the SLC.
+**English:** the same three components and timings as VQA. A dictionary is allowed for reading only: a standard Oxford dictionary, not a thesaurus or bilingual one. The pass mark is around 55% for reading and writing, and 100% (10 out of 10) for the SLC.
 
 ## The SLC (speaking, listening and communication)
 
 - The learner joins a call with **up to 4 other learners**.
 - An email arrives **7 days before** with a discussion topic, which can't be chosen.
-- They prepare a **4 to 7 minute presentation**. With VQA (TQUK) they can pick their own presentation topic, which needs doing 7 days before. On the day, each learner presents.
+- They prepare a **4 to 7 minute presentation**. With VQA they can pick their own presentation topic, which needs doing 7 days before. On the day, each learner presents.
 - They're asked questions by the other learners, and must ask the others questions too.
 
 ## City and Guilds

@@ -2,7 +2,7 @@ slug: scripts-fs-failed
 title: Failed Functional Skills exams (maths or English)
 section: scripts
 position: 50
-source: Call leads explained / scripts (Google Doc), 29 Oct 2026
+source: Call leads explained / scripts (Google Doc), 29 Oct 2026. Updated 7 Dec 2026 for the end of basic and premium bundles
 ---
 Check WooCommerce first, and book through their existing account: see [Lead types](#/kb/p?slug=scripts-lead-types).
 
@@ -32,7 +32,7 @@ Check WooCommerce first, and book through their existing account: see [Lead type
 
 ## 4. If they didn't have our course, recommend it
 
-> "We always strongly advise our premium course for Functional Skills exams. It covers everything you need to revise and pass, and when it's completed we have a 93% success rate, so you can be confident you're using the best materials."
+> "We always strongly advise our full course for Functional Skills exams. It covers everything you need to revise and pass, and when it's completed we have a 93% success rate, so you can be confident you're using the best materials."
 
 Explain revise, practice questions, topic tests and progress tracking. See [The courses](#/kb/p?slug=pfs-courses).
 
@@ -46,7 +46,7 @@ Resit rules: [Access arrangements, resits and support](#/kb/p?slug=pfs-access-re
 
 > "Do you have any questions about anything we've gone through?"
 
-> "Moving forward, it's just a case of getting you registered. The day you register, you get the full premium course, so you can start revising today. The exam is on book now, choose the date later, so it's ready whenever you are (or we can pick an exact date if you need one). Shall we get you started today?"
+> "Moving forward, it's just a case of getting you registered. The day you register, you get the full course, so you can start revising today. The exam is on book now, choose the date later, so it's ready whenever you are (or we can pick an exact date if you need one). Shall we get you started today?"
 
 Back up the price if needed (see [Lead types](#/kb/p?slug=scripts-lead-types)).
 

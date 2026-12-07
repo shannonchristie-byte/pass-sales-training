@@ -2,13 +2,13 @@ slug: objection-not-ready
 title: "I'm not ready to start yet" or "I want to wait"
 section: objections
 position: 40
-source: Objection handling draft (plan doc, 28 Oct 2026), from the General and PFS sales policies
+source: Objection handling draft (plan doc, 28 Oct 2026), from the General and PFS sales policies; result times from Call leads explained / scripts (Google Doc, last changed 4 Dec 2026), 7 Dec 2026
 ---
 ## Lines to use
 
 > "When do you need the qualification by?"
 
-Then work back from that date, allowing for results times (TQUK about 6 working days).
+Then work back from that date, allowing for results times (VQA (formerly TQUK) 2 to 6 working days; Open Awards 6 to 16).
 
 > "If you book now you can start the course straight away and choose your exam date later, so you're not locked in."
 

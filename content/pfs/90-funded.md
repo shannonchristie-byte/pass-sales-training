@@ -2,7 +2,7 @@ slug: pfs-funded
 title: Funded courses
 service: pfs
 position: 90
-source: PFS sales process and policies (Google Doc), 29 Oct 2026
+source: PFS sales process and policies (Google Doc, last changed 23 Nov 2026), 7 Dec 2026
 ---
 For someone who qualifies, we pay for the **course** part. The learner pays for the **exam** only.
 
@@ -25,7 +25,7 @@ If they don't qualify, reassure them we'll help them get their qualification eit
 
 ## What it costs the learner
 
-- The course is free, worth about £284 per subject.
+- The course is free. What it would have cost is the course-only price on [PFS prices](#/kb/p?slug=pfs-prices).
 - The exam on book now, choose the date later **must be paid and can't be discounted**. The amount is on [PFS prices](#/kb/p?slug=pfs-prices).
 - Why they pay for the exam: each person has to be entered with the exam board as an individual candidate. That's how they gain the Ofqual-regulated qualification.
 - They can use a payment plan, or the deposit route for exam board registration. At least the deposit must be paid before the course starts.
@@ -33,7 +33,7 @@ If they don't qualify, reassure them we'll help them get their qualification eit
 
 ## Putting a funded booking through
 
-1. Add the **basic bundle** to the basket.
+1. Add the **course and the exam to the basket separately**, not as a bundle.
 2. The exam must be on **book now, choose the date later**.
 3. At checkout, enter the promo code: **fsfunded1!** for one subject, **fsfunded2!** for two.
 

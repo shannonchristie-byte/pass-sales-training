@@ -2,7 +2,7 @@ slug: astar-payment-support
 title: Payment, letters, cancellations and changes
 service: astar
 position: 70
-source: A-star sales process and policy (Google Doc), 29 Oct 2026
+source: A-star sales process and policy (Google Doc, last changed 30 Nov 2026) and astarequivalency.co.uk product pages, 7 Dec 2026
 ---
 ## Payment options
 
@@ -12,7 +12,7 @@ We take **debit cards, credit cards and American Express**.
 | --- | --- | --- |
 | **Pay in full**: always preferred | One payment, nothing more to pay | No restrictions |
 | **Klarna** | 3 equal interest-free payments: on the day they register, then 1 month later, then 1 month after that | No restrictions |
-| **Clearpay** | 4 equal interest-free payments, every 2 weeks, the first on the day they register | No restrictions |
+| **Clearpay** | 4 equal interest-free payments, every 2 weeks, the first on the day they register. The website says the order must be at least £199 | No restrictions |
 | **PayPal** | 3 equal interest-free monthly payments, the first on the day they register | No restrictions |
 
 To take payment without a call, use the [A Star magic link generator](https://astarequivalency.co.uk/magic-login-link-generator/) with their email.

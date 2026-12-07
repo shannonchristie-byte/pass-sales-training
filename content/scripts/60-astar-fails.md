@@ -2,7 +2,7 @@ slug: scripts-astar-fails
 title: A Star exam fails
 section: scripts
 position: 60
-source: Call leads explained / scripts (Google Doc), 29 Oct 2026
+source: Call leads explained / scripts (Google Doc), 29 Oct 2026. Updated 7 Dec 2026 for the three ways to buy and the discount codes
 ---
 Check A Star WooCommerce first: see [Lead types](#/kb/p?slug=scripts-lead-types). These are support calls as much as sales calls. See also the resit list on [A Star discounts](#/kb/p?slug=astar-discounts).
 
@@ -35,7 +35,7 @@ Open the subject page and talk through the exam's length and structure. Results 
 ## 5. What we can do to help with their resit
 
 - A discount on the course if they book their resit and don't have the course yet
-- Half-price, or even free, fast track if they're in a rush
+- Half-price, or even free, fast track if they're in a rush (codes **halfpricefasttrack** and **freefasttrack**, see [A Star discounts](#/kb/p?slug=astar-discounts))
 - A provider letter if their provider or university is pressuring them. It often takes the pressure off and gives them time to resit
 
 ## 6. Why book now

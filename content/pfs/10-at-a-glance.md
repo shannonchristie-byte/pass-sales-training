@@ -2,7 +2,7 @@ slug: pfs-at-a-glance
 title: PFS at a glance
 service: pfs
 position: 10
-source: PFS sales process and policies (Google Doc), 29 Oct 2026
+source: PFS sales process and policies (Google Doc, last changed 23 Nov 2026), 7 Dec 2026. Bundle details checked on passfunctionalskills.co.uk, 7 Dec 2026
 ---
 Pass Functional Skills (PFS) is the UK's leading provider of Functional Skills qualifications. Nursing is the biggest sector we support, and Functional Skills will probably make up about 80% of your calls.
 
@@ -24,7 +24,7 @@ Pass Functional Skills (PFS) is the UK's leading provider of Functional Skills q
 4. **Ofqual regulated.**
 5. **Flexible, self-paced course.**
 6. **Price:** lowest cost guaranteed for a like-for-like product.
-7. **Free resit** with the premium bundle.
+7. **Free resit** with the course and exam bundle.
 8. **Free demo** of the course and exam for those who need it.
 9. **We work directly with universities and training providers** across many sectors.
 10. **93% pass rate** for those who complete the course. As long as the learner puts the effort in, they should pass.
@@ -35,7 +35,7 @@ Pass Functional Skills (PFS) is the UK's leading provider of Functional Skills q
 | --- | --- |
 | The UK's leading provider, first on Google | |
 | Always Ofqual regulated | Not always Ofqual regulated |
-| Quickest results (with VQA (TQUK)) | |
+| Quickest results (with VQA (formerly TQUK)) | |
 | Online exams that can be taken anywhere in the world | Restrictions on how and when the qualification can be done |
 | Market-leading course | Third-party software for their courses |
 | Prices include VAT | Website prices are often before VAT, so 20% is added at checkout |

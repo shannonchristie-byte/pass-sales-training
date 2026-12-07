@@ -2,7 +2,7 @@ slug: pfs-demos
 title: Running a demo
 service: pfs
 position: 100
-source: PFS sales process and policies (Google Doc), 29 Oct 2026
+source: PFS sales process and policies (Google Doc, last changed 23 Nov 2026), 7 Dec 2026
 ---
 A demo of the course and exam is a great way to show what we provide. The longer you engage with a learner, the more likely they are to register, and a demo gives you 30 minutes to talk about the benefits.
 
@@ -34,7 +34,7 @@ Call **10 minutes before** to check they still want to go ahead, and ask which s
 8. **Other points:** 24/7 access, as quick or slow as they like, around 50 hours of study recommended, and a 93% success rate when completed.
 9. **Questions?** Ask if they have any questions about the course. If not, stop sharing the course and **share the exam screen**.
 10. **The exam.** Explain how they'll get the exam link and the invigilation. Show how to move between questions: they can go back and forth freely and use pen and paper for notes. For maths, they can use words instead of numbers if that's easier.
-11. **Results:** for maths, 1 to 6 working days with VQA (TQUK), a digital certificate, and the qualification is Ofqual regulated.
+11. **Results:** for maths, 1 to 6 working days with VQA (formerly TQUK), a digital certificate, and the qualification is Ofqual regulated.
 12. **Make the booking.** Open a new incognito tab and talk them through it as normal.
 
 > **To check:** step 10 says exams are marked by humans, and step 6 says the demo has 20 exam-board-specific maths mocks. Both differ from [The courses](#/kb/p?slug=pfs-courses).

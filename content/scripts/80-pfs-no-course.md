@@ -2,7 +2,7 @@ slug: scripts-pfs-no-course
 title: PFS exam without a course
 section: scripts
 position: 80
-source: Call leads explained / scripts (Google Doc), 29 Oct 2026
+source: Call leads explained / scripts (Google Doc), 29 Oct 2026. Updated 7 Dec 2026 for the end of basic and premium bundles
 ---
 Check WooCommerce first: it may be a resit, or they may have bought the course separately. See [Lead types](#/kb/p?slug=scripts-lead-types).
 
@@ -18,7 +18,7 @@ Check WooCommerce first: it may be a resit, or they may have bought the course s
 
 > "I can see you booked the exam only, so I was wondering what you're using to revise at the moment?"
 
-> "We always strongly advise our full premium course for these exams. When it's completed we have a 93% success rate, so it's the best revision you can use to be fully prepared and pass."
+> "We always strongly advise our full course for these exams. When it's completed we have a 93% success rate, so it's the best revision you can use to be fully prepared and pass."
 
 Explain the course in detail: the Initial Assessment, videos, practice questions, mock tests and progress tracking. See [The courses](#/kb/p?slug=pfs-courses).
 

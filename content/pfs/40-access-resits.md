@@ -2,7 +2,7 @@ slug: pfs-access-resits
 title: Access arrangements, resits and support
 service: pfs
 position: 40
-source: PFS sales process and policies (Google Doc), 29 Oct 2026
+source: PFS sales process and policies (Google Doc, last changed 23 Nov 2026), 7 Dec 2026
 ---
 ## Access arrangements
 
@@ -12,7 +12,7 @@ The boards need time to approve and apply arrangements:
 
 | Exam board | What's available | Time to approve |
 | --- | --- | --- |
-| VQA (TQUK) | 25% extra time only | 6 working days |
+| VQA (formerly TQUK) | 25% extra time only | 6 working days |
 | Open Awards | All access arrangements | 10 working days |
 | City and Guilds | 25% extra time only | 20 working days |
 
@@ -27,7 +27,7 @@ In extreme circumstances, beyond the usual reasons for access arrangements (for 
 ## Resits
 
 - A learner can retake an exam any time after getting the results of the last one.
-- **VQA (TQUK):** 3 resits until the next cycle. **Open Awards and City and Guilds:** up to 5. After that they'd need to change exam board.
+- **VQA:** 3 resits until the next cycle. **Open Awards and City and Guilds:** up to 5. After that they'd need to change exam board.
 - **Maths:** the whole exam is resat.
 - **English:** only the failed components are resat, not all three.
 - If they need results by a certain date, ask what the date is and work back from it to pick an exam that allows for the results time.
@@ -36,7 +36,7 @@ In extreme circumstances, beyond the usual reasons for access arrangements (for 
 
 - For English, learners can do different components with different exam boards, and we organise a credit transfer.
 - Merging component passes into the full qualification costs a fee (see [PFS prices](#/kb/p?slug=pfs-prices)) and usually takes 5 working days.
-- **VQA (TQUK)** doesn't issue component certificates. It only completes a credit transfer if the learner holds a pass for one of the components.
+- **VQA** doesn't issue component certificates. It only completes a credit transfer if the learner holds a pass for one of the components.
 - **Open Awards and City and Guilds** give a component certificate or evidence of passing, which the learner can take elsewhere.
 
 ## Provider letters

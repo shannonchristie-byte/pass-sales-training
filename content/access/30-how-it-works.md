@@ -2,7 +2,7 @@ slug: access-how-it-works
 title: How the diploma works
 service: access
 position: 30
-source: Access courses sales policy (Google Doc), 29 Oct 2026
+source: Access courses sales policy (Google Doc, last changed 25 Nov 2026), 7 Dec 2026
 ---
 ## What's included
 

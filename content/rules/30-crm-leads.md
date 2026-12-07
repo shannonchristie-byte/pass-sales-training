@@ -2,7 +2,7 @@ slug: rules-crm-leads
 title: Leads, callbacks and the Sales CRM
 section: rules
 position: 30
-source: Sales process and policy 25/02/2026 and Call leads explained / scripts (Google Docs), plus later CRM changes, 29 Oct 2026
+source: Sales process and policy 25/02/2026 (Google Doc, last changed 30 Oct 2026) and Call leads explained / scripts (Google Doc, last changed 4 Dec 2026), plus later CRM changes, 7 Dec 2026
 ---
 All call leads and callbacks for every service are in the **Sales CRM** (Airtable). There are general leads anyone can take, and your own personal callbacks. Full guide: [how to use the Sales CRM](https://docs.google.com/document/d/1wGS3Jwnyj3_zOrhlCOhVJlJor7EN0JGmpROPcudwv6Q/edit?tab=t.0#heading=h.m29wwoxoy7oy).
 
@@ -22,7 +22,7 @@ All call leads and callbacks for every service are in the **Sales CRM** (Airtabl
 - On the third unanswered call, add your name to show it was made, and send the follow-up email.
 - On your own callbacks, where you know they need to buy, chase as you judge best, without pestering.
 
-> **To check:** both docs mention a "Move to 5:30" option after the third call. It was hidden in July 2026. What should people tick now?
+> **To check:** both docs still (4 Dec 2026) mention a "Move to 5:30" option after the third call. It was hidden in July 2026. What should people tick now?
 
 ## Your personal callbacks
 

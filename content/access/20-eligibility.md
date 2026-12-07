@@ -2,7 +2,7 @@ slug: access-eligibility
 title: Eligibility and the application process
 service: access
 position: 20
-source: Access courses sales policy (Google Doc), 29 Oct 2026
+source: Access courses sales policy (Google Doc, last changed 25 Nov 2026), 7 Dec 2026
 ---
 Before completing a sale, check three things: is the learner **eligible**, **compatible** and **suitable**?
 

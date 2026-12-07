@@ -2,7 +2,7 @@ slug: alevel-call-guide
 title: Call guide
 service: alevel
 position: 60
-source: Pass A Level process and policy (Google Doc), 29 Oct 2026
+source: Pass A Level process and policy (Google Doc, last changed 28 Aug 2026), Shannon's notes and learned.md (23 Nov 2026), 7 Dec 2026
 ---
 ## 1. Introduce yourself and the reason for the call
 
@@ -24,8 +24,10 @@ source: Pass A Level process and policy (Google Doc), 29 Oct 2026
 
 > "From what we've discussed, the best option is the course and exam, so you have all the revision to prepare and the exam booking sorted for you. Let me talk you through how it works."
 
+- There are three ways to buy: **exam only**, **course only**, or the **course and exam together**, which is cheaper than buying them separately. Recommend the course and exam.
+- Add-ons: the **practical** for Biology, Chemistry and Physics, and **UCAS predicted grades**, which can only be bought with the course.
 - Exams are **once a year, in the summer, in person** at an approved centre.
-- Once booked, our exams team finds the nearest centre with availability for their subjects and board, checks they're happy, and secures it. If they book coursework or practicals, we arrange those too.
+- Once booked, our exams team finds the nearest centre with availability for their subjects and board, checks they're happy, and secures it. If they book coursework or practicals, we arrange those too. Science practicals are at a small number of labs, usually not the centre for the written papers, so never promise where.
 - The team asks for anything else needed, including evidence for access arrangements.
 - Results come out for everyone on the same day, usually the second Thursday in August.
 
@@ -33,7 +35,7 @@ source: Pass A Level process and policy (Google Doc), 29 Oct 2026
 
 ## 5. Explain the course
 
-> "The full premium course is online, so you can use it anywhere, 24/7, as quickly or slowly as you like, around your other commitments."
+> "The full course is online, so you can use it anywhere, 24/7, as quickly or slowly as you like, around your other commitments."
 
 Walk through revise, practice questions, online tests, mock exams for each board, and progress tracking. See [The courses](#/kb/p?slug=alevel-courses).
 

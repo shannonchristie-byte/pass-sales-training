@@ -17,6 +17,7 @@ import { requireSignedIn, requireTrainer, requireManager } from '../auth.js';
 import { SERVICES } from '../services.js';
 import { audit } from '../db.js';
 import { bestParts, claudeAnswer, chatErrorMessage } from '../kb-chat.js';
+import { snapshotReference } from '../sales-reference.js';
 
 const ASKS_PER_HOUR = 60;
 
@@ -28,6 +29,17 @@ export const SECTIONS = [
   { key: 'tawk', name: 'Tawk answers', detail: 'Ready answers for live chat' },
   { key: 'resources', name: 'Sales resources', detail: 'Websites, magic links, tools, support addresses and discount codes' },
 ];
+
+/**
+ * The price list: every service's prices page (a service page whose slug ends
+ * "-prices") on one long page, in service order. Each stays a page of its own service, edited
+ * and checked there; this only gathers them (Shannon, 7 Dec 2026).
+ */
+export const PRICE_LIST = {
+  key: 'prices',
+  name: 'Price list',
+  detail: 'Every price to quote, after the 20% sale, for every service',
+};
 
 const MAX_BODY = 200_000;
 
@@ -46,7 +58,7 @@ function snippet(body, q) {
   return (from > 0 ? '…' : '') + plain.slice(from, at + q.length + 90) + '…';
 }
 
-export function knowledgeRoutes(db, { askModel = claudeAnswer } = {}) {
+export function knowledgeRoutes(db, { askModel = claudeAnswer, reference = async () => snapshotReference() } = {}) {
   const router = express.Router();
   router.use(requireSignedIn);
 
@@ -102,7 +114,7 @@ export function knowledgeRoutes(db, { askModel = claudeAnswer } = {}) {
   }
 
   router.get('/', (req, res) => {
-    res.json({ services: SERVICES, sections: SECTIONS, pages: db.prepare(PAGE_LIST).all() });
+    res.json({ services: SERVICES, sections: SECTIONS, priceList: PRICE_LIST, pages: db.prepare(PAGE_LIST).all() });
   });
 
   /**
@@ -111,8 +123,30 @@ export function knowledgeRoutes(db, { askModel = claudeAnswer } = {}) {
    * page is still its own record underneath: edited, versioned and checked
    * on its own.
    */
+  /** What a sale is worth and the discount codes, from the B2C Sales app. */
+  router.get('/worth', async (req, res) => {
+    res.json(await reference());
+  });
+
   router.get('/all/:key', (req, res) => {
     const key = req.params.key;
+    if (key === PRICE_LIST.key) {
+      const order = (s) => { const i = SERVICES.findIndex((x) => x.key === s); return i < 0 ? 99 : i; };
+      const pages = db.prepare(`
+        SELECT p.slug, p.title, p.service, p.section, p.position, p.body, p.source, p.updated_at, p.checked_at,
+               c.name AS checked_by_name, u.name AS updated_by_name,
+               (SELECT COUNT(*) FROM kb_suggestions s WHERE s.page_id = p.id AND s.status = 'pending') AS pending_suggestions
+          FROM kb_pages p LEFT JOIN people c ON c.id = p.checked_by LEFT JOIN people u ON u.id = p.updated_by
+         WHERE p.slug LIKE '%-prices' AND p.service IS NOT NULL`).all()
+        .sort((a, b) => order(a.service) - order(b.service) || a.position - b.position)
+        .map((p) => {
+          const service = SERVICES.find((s) => s.key === p.service);
+          const name = service?.name || '';
+          if (!name || p.title.includes(name)) return p;
+          return { ...p, title: /^prices$/i.test(p.title) ? name : `${name}: ${p.title}` };
+        });
+      return res.json({ item: PRICE_LIST, pages });
+    }
     const item = SERVICES.find((s) => s.key === key) || SECTIONS.find((s) => s.key === key);
     if (!item) return res.status(404).json({ error: 'No such service.' });
     const pages = db.prepare(`

@@ -2,7 +2,7 @@ slug: tawk-pfs-questions
 title: PFS replies to common questions
 section: tawk
 position: 40
-source: Tawk response hint sheet (Google Doc), 29 Oct 2026
+source: Tawk response hint sheet (Google Doc), 29 Oct 2026. Updated 7 Dec 2026 for the VQA name and the end of basic and premium bundles
 ---
 Ready replies for the PFS questions that come up most on chat. For phone calls, see [objection handling](#/kb/s?key=objections).
 
@@ -10,7 +10,7 @@ Ready replies for the PFS questions that come up most on chat. For phone calls, 
 
 > There's no obligation to do the revision course. We just don't recommend sitting the exam without some kind of structured revision (a tutor, college course or online course). There's a lot to cover, as it's equivalent to a GCSE, and it's very difficult to pass otherwise.
 >
-> Our course is the natural choice for most learners, because it works out cheaper bought with the exam, and you get a free resit too.
+> Our course is the natural choice for most learners. If you buy it with the exam in our course and exam bundle, you get a free resit too.
 
 See also [PFS exam without a course](#/kb/p?slug=scripts-pfs-no-course).
 

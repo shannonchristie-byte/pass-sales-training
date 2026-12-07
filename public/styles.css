@@ -361,3 +361,10 @@ details.card.add form { margin-top: var(--space-3); display: grid; gap: var(--sp
 .course-feedback.wrong { background: var(--color-warning-bg); color: var(--color-warning-700); }
 .course-feedback .prose, .course-feedback div { color: var(--text); }
 .course-nav { max-width: 46rem; justify-content: space-between; margin-top: var(--space-3); }
+
+/* What a sale is worth */
+table.worth { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+table.worth th, table.worth td { padding: 6px 10px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
+table.worth td.num, table.worth th.num { text-align: center; }
+table.worth thead th { font-weight: 600; font-size: 0.8rem; }
+table.worth .bad { color: var(--color-danger-700); }

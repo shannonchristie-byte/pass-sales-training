@@ -2,7 +2,7 @@ slug: scripts-astar-contact
 title: A Star contact form
 section: scripts
 position: 100
-source: Call leads explained / scripts (Google Doc), 29 Oct 2026
+source: Call leads explained / scripts (Google Doc), 29 Oct 2026. Updated 7 Dec 2026 for the three ways to buy (exam only, course only, course and exam bundle)
 ---
 The standard A Star sales call. Before you start, check the teaching route: [A Star at a glance](#/kb/p?slug=astar-at-a-glance).
 
@@ -20,9 +20,11 @@ The standard A Star sales call. Before you start, check the teaching route: [A S
 
 ## 3. The course
 
-> "You get the full premium revision course: an online course covering every topic that could come up in the exam, with video demonstrations, practice questions, mock exams and progress tracking. When it's completed we have a 93% success rate, so it's the best revision you can use."
+> "You get the full revision course: an online course covering every topic that could come up in the exam, with video demonstrations, practice questions, mock exams and progress tracking. When it's completed we have a 93% success rate, so it's the best revision you can use."
 
 > "Do you have any questions about the course or the revision side?"
+
+Offer the **course and exam bundle** first: on the website it's **Exam + Course**, with 12 months of course access. Exam only and course only are the fallbacks. See [What we offer](#/kb/p?slug=astar-what-we-offer).
 
 ## 4. The exams
 

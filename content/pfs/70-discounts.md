@@ -2,7 +2,7 @@ slug: pfs-discounts
 title: Discounts and offers
 service: pfs
 position: 70
-source: PFS sales process and policies (Google Doc), 29 Oct 2026. The urgency lines are kept as written at Shannon's request (28 Oct 2026)
+source: PFS sales process and policies (Google Doc, last changed 23 Nov 2026), 7 Dec 2026. Codes from the B2C Sales app's discount code list, 7 Dec 2026. The urgency lines are kept as written at Shannon's request (28 Oct 2026)
 ---
 ## The rules
 
@@ -20,9 +20,31 @@ source: PFS sales process and policies (Google Doc), 29 Oct 2026. The urgency li
 
 For exam only or a bundle, suggest **a date further ahead**. Exam bookings work like flights: the earlier they book, the cheaper it can be. The cheapest dates are 4 months ahead.
 
+## Which code to use
+
+The basic and premium codes (for example ml2basic10 and ml2premium10) stopped working on 18 November 2026. Use these:
+
+| Code | What it does |
+| --- | --- |
+| **ml1bundle10** | 10% off the course: Maths Level 1 bundle |
+| **ml2bundle10** | 10% off the course: Maths Level 2 bundle |
+| **el1bundle10** | 10% off the course: English Level 1 bundle |
+| **el2bundle10** | 10% off the course: English Level 2 bundle |
+| **fsfunded1!** | Funded course, 1 subject. See [Funded courses](#/kb/p?slug=pfs-funded) |
+| **fsfunded2!** | Funded course, 2 subjects |
+| **99course!** | Makes the course £99 (reserve price) |
+| **49course!** | Makes the course £49 (reserve price) |
+| **courseexam5off** | 5% off the full basket. Only when the exam is within a month |
+| **double5off** | 5% off the full basket. Only on double doubles |
+| **fsexam5off** | 5% off an exam-only booking. Only when the exam is within a month |
+
+Use **one code per bundle in the basket**, not one for the order. A Level 2 double double needs both ml2bundle10 and el2bundle10.
+
+> **To check:** the three 5% codes take money off the exam, but the policy doc says discounts never apply to the exam. Confirm when the 5% codes may be used.
+
 ## Related
 
 - [Payment options](#/kb/p?slug=pfs-payment), for spreading the cost
 - [Funded courses](#/kb/p?slug=pfs-funded), for those who qualify
-- [Discount codes](#/kb/p?slug=resources-discount-codes), to copy into the basket
+- [Discount codes](#/kb/p?slug=resources-discount-codes), the full list for every service
 - ["It's too expensive"](#/kb/p?slug=objection-too-expensive) and [urgency and discounts](#/kb/p?slug=objection-urgency-discounts)

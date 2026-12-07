@@ -2,7 +2,7 @@ slug: access-call-guide
 title: Call guide and common concerns
 service: access
 position: 50
-source: Access courses sales policy (Google Doc), 29 Oct 2026
+source: Access courses sales policy (Google Doc, last changed 25 Nov 2026), 7 Dec 2026
 ---
 ## The call at a glance
 
@@ -93,7 +93,11 @@ See [Eligibility and the application process](#/kb/p?slug=access-eligibility) fo
 
 Take payment in full if you can. If they ask about spreading the cost, see [Prices, payment and refunds](#/kb/p?slug=access-prices).
 
-> "Your order's now been placed. You'll also get the application form, which needs completing before your application can be reviewed. Once it's reviewed, we'll update you on next steps. Do you have any final questions? Thank you for your time, and good luck. If you need anything after the call, just get in touch."
+> "Your order's now been placed. You should get your order confirmation and a copy of the terms and conditions shortly. If you haven't received anything within around 15 minutes, please give us a call back. I'll also send across your access to the learning portal, which you can use straight away."
+
+> "You'll also get the application form, which needs completing before your application can be reviewed. Once it's reviewed, we'll update you on next steps. Do you have any final questions? Thank you for your time, and good luck. If you need anything after the call, just get in touch."
+
+> **To check:** the call guide now says learning portal access is sent straight after payment, but the application process says learners get access to the learning materials only once their application is approved and they're enrolled. Confirm which is right.
 
 ## If they hesitate or object
 

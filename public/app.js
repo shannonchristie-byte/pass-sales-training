@@ -20,6 +20,7 @@ const ROUTES = {
   '/kb/p': { part: 'kb', title: 'Knowledge base', view: kbArticle },
   '/kb/search': { part: 'kb', title: 'Search', view: kbSearch },
   '/kb/ask': { part: 'kb', title: 'Ask a question', view: kbAsk },
+  '/kb/worth': { part: 'kb', title: 'What a sale is worth', view: kbWorth },
   '/kb/edit': { part: 'kb', title: 'Edit page', view: kbEdit, trainer: true },
   '/kb/new': { part: 'kb', title: 'Add a section', view: kbNew, trainer: true },
   '/kb/history': { part: 'kb', title: 'Page history', view: kbHistory, trainer: true },
@@ -164,6 +165,8 @@ function shell(r, path) {
             </form>
             ${navLink('/kb', 'Home', 'home', path === '/kb' ? path : '')}
             ${navLink('/kb/ask', 'Ask a question', 'message-circle', path)}
+            <a class="nav-link ${path === '/kb/s' && parseHash().params.get('key') === 'prices' ? 'active' : ''}" href="#/kb/s?key=prices">${raw(icon('pound'))}<span>Price list</span></a>
+            ${navLink('/kb/worth', 'What a sale is worth', 'star', path)}
             <div class="nav-heading">Services</div>
             ${(state.kb?.services || []).map((s) => {
               const here = path.startsWith('/kb/') && (parseHash().params.get('key') === s.key || state.kb.pages.find((p) => p.slug === parseHash().params.get('slug'))?.service === s.key);
@@ -258,6 +261,11 @@ async function kbHome(main) {
       <div class="ask-row"><input id="ask-home-q" name="q" placeholder="For example: can I offer a discount on a PFS exam?" maxlength="1000" required>
       <button class="btn primary" type="submit">Ask</button></div>
     </form>
+    <h2>Prices</h2>
+    <div class="tiles">
+      ${tile('#/kb/s?key=prices', 'Price list', 'Every price to quote, after the 20% sale', kb.pages.filter((p) => p.service && p.slug.endsWith('-prices')).length)}
+      <a class="tile" href="#/kb/worth"><div class="tile-title">What a sale is worth</div><div class="muted small">Stars for every product, from the B2C Sales app</div></a>
+    </div>
     <h2>Services</h2>
     <div class="tiles">
       ${kb.services.map((s) => tile(`#/kb/s?key=${s.key}`, s.name, s.detail || '', pagesFor(kb, 'service', s.key).length, s.logo))}
@@ -309,7 +317,8 @@ async function kbService(main, { params }) {
           ${p.source ? html`<p class="muted small source">Moved across from: ${p.source}</p>` : ''}
           <p class="to-top small"><a href="#/kb/s?key=${key}" data-action="top">Back to the top</a></p>
         </section>`)}` : html`<div class="card empty"><p>Nothing here yet.</p></div>`}
-    ${isTrainer() ? html`<p class="add-part"><a class="btn" href="#/kb/new?key=${key}">${raw(icon('plus', { size: 'sm' }))} Add a section</a></p>` : ''}`;
+    ${key === 'prices' ? html`<p class="add-part"><a class="btn" href="#/kb/worth">${raw(icon('star', { size: 'sm' }))} What a sale is worth</a> <a class="btn" href="#/kb/p?slug=resources-discount-codes">Discount codes</a></p>` : ''}
+    ${isTrainer() && key !== 'prices' ? html`<p class="add-part"><a class="btn" href="#/kb/new?key=${key}">${raw(icon('plus', { size: 'sm' }))} Add a section</a></p>` : ''}`;
 
   /* Jumping moves down the page without redrawing it, and keeps the address
      pointing at the part, so a copied link or a refresh lands in the same place. */
@@ -339,6 +348,41 @@ async function kbService(main, { params }) {
       } catch (err) { notifyError(err); }
     },
   });
+}
+
+/**
+ * What a sale is worth: the stars each product earns, from the B2C Sales app,
+ * next to the price list (Shannon, 7 Dec 2026). Read-only here: Shannon and
+ * Poppy change it in the B2C Sales app, and it shows here within minutes. If
+ * that app can't be reached, the copy taken on 7 Dec shows, and says so.
+ */
+async function kbWorth(main) {
+  const data = await get('/knowledge/worth');
+  const m = data.multipliers || {};
+  const cell = (v) => (v == null
+    ? html`<span class="muted" title="Not available">—</span>`
+    : v < 0 ? html`<strong class="bad">−${Math.abs(v)}</strong>` : html`<strong>${v}</strong>`);
+  main.innerHTML = html`
+    <p class="crumbs"><a href="#/kb">Knowledge base</a> / <a href="#/kb/s?key=prices">Price list</a></p>
+    <h1>What a sale is worth</h1>
+    <p class="lead">Every product, and the stars it earns: the product across the top, how it was paid for down the side. A discount costs stars as well as revenue.</p>
+    <p class="muted small">${data.live
+      ? html`The same table as the B2C Sales app${data.updatedAt ? html`, last changed ${fmtDate(String(data.updatedAt).slice(0, 19).replace('T', ' '))}` : ''}. Shannon and Poppy change it there.`
+      : html`<span class="badge warn">Copy</span> The B2C Sales app couldn't be reached, so this is the copy taken on 7 Dec 2026. Check the B2C Sales app if a figure matters.`}</p>
+    <div class="card">
+      <h2>And what the day is worth</h2>
+      <p>On top of whatever the product earns: Saturdays and Sundays <strong>× ${m.weekend ?? 1.5}</strong>, bank holidays <strong>× ${m.bankHoliday ?? 2}</strong>.</p>
+    </div>
+    ${(data.services || []).map((s) => html`
+      <section class="card">
+        <h2>${s.name}</h2>
+        <div class="table-wrap"><table class="worth">
+          <thead><tr><th></th>${s.columns.map((c) => html`<th class="num">${c}</th>`)}</tr></thead>
+          <tbody>${s.rows.map((r) => html`<tr><th scope="row">${r.label}</th>${r.cells.map((v) => html`<td class="num">${cell(v)}</td>`)}</tr>`)}</tbody>
+        </table></div>
+        ${s.note ? html`<p class="muted small">${s.note}</p>` : ''}
+      </section>`)}
+    <p class="add-part"><a class="btn" href="#/kb/s?key=prices">${raw(icon('pound', { size: 'sm' }))} Price list</a> <a class="btn" href="#/kb/p?slug=resources-discount-codes">Discount codes</a></p>`;
 }
 
 /**

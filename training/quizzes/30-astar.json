@@ -19,7 +19,11 @@
     {
       "key": "primary",
       "question": "Someone on the PGCE route into primary teaching needs a science. Which is usually best?",
-      "options": ["Combined Science", "Biology", "Either: it makes no difference"],
+      "options": [
+        "Combined Science",
+        "Biology",
+        "Either: it makes no difference"
+      ],
       "answer": 0,
       "explanation": "Combined Science is usually best for primary teaching, Biology for secondary.",
       "page": "astar-at-a-glance"
@@ -27,7 +31,11 @@
     {
       "key": "apprenticeship",
       "question": "What's the best option for someone on a teaching apprenticeship?",
-      "options": ["A Star equivalency", "A full GCSE", "Functional Skills (PFS)"],
+      "options": [
+        "A Star equivalency",
+        "A full GCSE",
+        "Functional Skills (PFS)"
+      ],
       "answer": 2,
       "explanation": "For a teaching apprenticeship, Functional Skills is the best option: equivalency isn't usually accepted.",
       "page": "astar-at-a-glance"
@@ -47,7 +55,10 @@
     {
       "key": "tier",
       "question": "A learner needs a grade 4 or 5 in maths. Which tier do you advise?",
-      "options": ["Higher", "Foundation"],
+      "options": [
+        "Higher",
+        "Foundation"
+      ],
       "answer": 1,
       "explanation": "Advise foundation for a grade 4 or 5: it's shorter with much higher pass rates. Higher is for grade 6 and above, such as teaching in Wales.",
       "page": "astar-exams"
@@ -78,11 +89,63 @@
     },
     {
       "key": "exam-price",
-      "question": "What does an A Star exam on its own cost, booked now with the date chosen later?",
-      "options": ["£149", "£199", "£259", "£388"],
+      "question": "A learner wants an A Star exam for less. What's the best way to bring the exam price down?",
+      "options": [
+        "Give 10% off the exam",
+        "Pick an exam date when booking, as far ahead as they can",
+        "Book now, choose the date later"
+      ],
       "answer": 1,
-      "explanation": "Exam only (BNCDL) is £199 for any subject. A chosen date can bring it down from £149.",
-      "page": "astar-prices"
+      "explanation": "Exams are never discounted. Exam prices work like flights: picking a date, especially further ahead, is usually cheaper than book now, choose the date later. Prices are on A Star prices.",
+      "page": "astar-discounts"
+    },
+    {
+      "key": "ways-to-buy",
+      "question": "What are the ways to buy A Star now?",
+      "options": [
+        "Premium bundle or basic bundle",
+        "Exam only, course only, or the course and exam bundle",
+        "Course and exam bundle only"
+      ],
+      "answer": 1,
+      "explanation": "The budget and complete (premium and basic) bundles are gone. Learners buy exam only, course only, or the course and exam bundle (Exam + Course on the website). Offer the bundle first.",
+      "page": "astar-what-we-offer"
+    },
+    {
+      "key": "course-access",
+      "question": "How long is A Star course access, on its own or in the bundle?",
+      "options": [
+        "3 months",
+        "12 months",
+        "Until they pass"
+      ],
+      "answer": 1,
+      "explanation": "The course comes with 12 months' access, whether it's course only or in the course and exam bundle.",
+      "page": "astar-courses"
+    },
+    {
+      "key": "discount-exam",
+      "question": "Which part of an A Star booking can you discount?",
+      "options": [
+        "The exam",
+        "Only the course, or the course part of the bundle",
+        "Anything, if the learner asks"
+      ],
+      "answer": 1,
+      "explanation": "No discounts on exams. Discounts only apply to course only or the course part of the bundle, and only if the learner asks or you'd lose the sale.",
+      "page": "astar-discounts"
+    },
+    {
+      "key": "bncdl-valid",
+      "question": "How long is an A Star book now, choose the date later booking valid for?",
+      "options": [
+        "3 months",
+        "12 months from purchase",
+        "No limit"
+      ],
+      "answer": 1,
+      "explanation": "Book now, choose the date later is valid for 12 months from purchase, so they must pick a date before then.",
+      "page": "astar-exams"
     },
     {
       "key": "early-result",

@@ -2,7 +2,7 @@ slug: scripts-astar-no-course
 title: A Star exam without a course
 section: scripts
 position: 70
-source: Call leads explained / scripts (Google Doc), 29 Oct 2026
+source: Call leads explained / scripts (Google Doc), 29 Oct 2026. Updated 7 Dec 2026 from astarequivalency.co.uk (the course is online with 12 months' access)
 ---
 Check WooCommerce first: it may be a resit, or they may have bought the course separately. See [Lead types](#/kb/p?slug=scripts-lead-types).
 
@@ -20,13 +20,11 @@ Check WooCommerce first: it may be a resit, or they may have bought the course s
 
 > "Providers and universities much prefer people to have their GCSE equivalencies when they apply, so it gives you a stronger chance of an offer. And the longer you give yourself to revise, the better: it takes the pressure off rushing."
 
-Explain the course: [The courses](#/kb/p?slug=astar-courses).
+Explain the course: [The courses](#/kb/p?slug=astar-courses). They buy it as **course only**, with 12 months' access.
 
 ## 4. Close
 
 > "Moving forward, it's just a case of getting you registered, and you'll have the course ready to start revising. Your exam is already booked. Shall we get that registered for you today, so you can make a start as soon as possible?"
-
-> **To check:** the doc says the course is "sent out" and takes about 3 working days, but the A Star course is online, with access straight away. Which is right?
 
 > "Just to confirm, this is for your (subject) GCSE equivalency course. Perfect. Could I start by taking the card number you'd like to pay with?"
 

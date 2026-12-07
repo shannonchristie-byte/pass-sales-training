@@ -43,7 +43,12 @@
     {
       "key": "maths-board",
       "question": "A maths learner doesn't know their exam board. Which do you use?",
-      "options": ["AQA", "OCR", "Edexcel", "WJEC"],
+      "options": [
+        "AQA",
+        "OCR",
+        "Edexcel",
+        "WJEC"
+      ],
       "answer": 2,
       "explanation": "For maths, if they don't know, use Edexcel, the most common.",
       "page": "pmg-exams"
@@ -51,7 +56,11 @@
     {
       "key": "english-board",
       "question": "An English learner doesn't know their exam board. Which do you use?",
-      "options": ["AQA", "Edexcel", "OCR"],
+      "options": [
+        "AQA",
+        "Edexcel",
+        "OCR"
+      ],
       "answer": 0,
       "explanation": "For English, if they don't know, use AQA.",
       "page": "pmg-exams"
@@ -59,7 +68,11 @@
     {
       "key": "centre-confirm",
       "question": "Once we offer a centre, how long does the learner have to confirm or decline it?",
-      "options": ["24 hours", "1 week", "1 month"],
+      "options": [
+        "24 hours",
+        "1 week",
+        "1 month"
+      ],
       "answer": 1,
       "explanation": "Admin emails to check they're happy, and they must confirm or decline within 1 week. They get a reminder if not.",
       "page": "pmg-exams"
@@ -79,10 +92,38 @@
     {
       "key": "hours",
       "question": "How many hours of study per subject do we recommend on a Pass GCSE course?",
-      "options": ["About 50", "About 100", "About 600"],
+      "options": [
+        "About 50",
+        "About 100",
+        "About 600"
+      ],
       "answer": 1,
       "explanation": "We recommend around 100 hours of study per subject.",
       "page": "pmg-at-a-glance"
+    },
+    {
+      "key": "flexible-series",
+      "question": "How long does a Pass GCSE exam booking stay valid?",
+      "options": [
+        "Only for the next series",
+        "Up to and including the equivalent series two years later",
+        "Forever"
+      ],
+      "answer": 1,
+      "explanation": "A booking stays valid up to and including the equivalent exam series two years later. The learner must contact us to confirm their series, and once admin confirms it, no refund is due.",
+      "page": "pmg-exams"
+    },
+    {
+      "key": "access-fees",
+      "question": "Does the Pass GCSE exam price include access arrangement fees?",
+      "options": [
+        "Yes",
+        "No: the centre charges them later, usually £100 to £150 per arrangement",
+        "Only for English"
+      ],
+      "answer": 1,
+      "explanation": "Access arrangement fees aren't included. They're charged by the centre, usually £100 to £150 per arrangement, and admin invoices once a centre is found.",
+      "page": "pmg-access-results"
     }
   ]
 }

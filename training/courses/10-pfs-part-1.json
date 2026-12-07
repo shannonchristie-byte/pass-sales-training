@@ -4,7 +4,7 @@
   "service": "pfs",
   "description": "What Pass Functional Skills is, who it's for, the 10 selling points, how the course works, the exam boards, access arrangements, resits, Entry Level 3 and Digital Skills. Each module ends with a knowledge check, then there's an end of course assessment.",
   "passMark": 80,
-  "source": "ProProfs, Course 2: PFS Part 1 - Product Knowledge (course 4149742), copied 30 Oct 2026. Text as written there; the template filler lines ProProfs left in (\"This is a paragraph with heading on top...\", \"Happy Editing\") are left out, \"27/4\" is corrected to \"24/7\", and the pictures are not copied.",
+  "source": "ProProfs, Course 2: PFS Part 1 - Product Knowledge (course 4149742), copied 30 Oct 2026. Text as written there; the template filler lines ProProfs left in (\"This is a paragraph with heading on top...\", \"Happy Editing\") are left out, \"27/4\" is corrected to \"24/7\", and the pictures are not copied. Updated 7 Dec 2026 for the VQA (formerly TQUK) name and the end of basic and premium bundles, from PFS sales process and policies (Google Doc, last changed 23 Nov 2026).",
   "items": [
     {
       "kind": "section",
@@ -167,7 +167,7 @@
     {
       "kind": "section",
       "title": "Module 3: The 10 Key Selling Points",
-      "body": "**Learn the 10 headline selling points of PFS — every salesperson must know them cold.**\n\n## 1. Speed of turnaround from booking to exam\n\nExams run 365 days a year, 24 hours a day, so a learner isn't waiting for months for a fixed sitting - useful for anyone working to a schedule\n\n## 2. Speed of results\n\nWe are registered with three major awarding bodies and can pick the fastest. VQA (TQUK) is the quickest, with results in 1–6 working days, and we choose the board that gets the learner their result in time. Results can be in within just 2 working days.\n\n## 3. Track your progress with course access\n\nThe dashboard shows course progress, current level, revision time required, and the steps to becoming 'ExamReady', so learners always know where they stand.\n\n## 4. Ofqual regulated\n\nBecause the qualification is Ofqual regulated, it is accepted by universities, apprenticeships, and employers across the UK.\n\n## 5. Course flexibility — self-paced\n\nOnline with 24/7 access; we recommend around 50 hours of study but it can be done as quickly or slowly as the learner likes, from home.\n\n## 6. Price — lowest cost guaranteed\n\nWe offer the most competitive pricing on a like-for-like service, and significantly less than a real GCSE.\n\n## 7. Free resit — with a premium bundle booking\n\nThe premium bundle includes one free resit (a full resit for math, a single component resit for English); the basic bundle and funded options do not.\n\n## 8. Free demo for course and exam, for those who need it\n\nA demo lets the learner see exactly what they're buying — course features and the exact system — which removed hesitation before they register.\n\n## 9. We work with universities and training providers across multiple sectors\n\nThis direct relationship is reassurance that our qualifications are known and accepted, not an unknown online certificate.\n\n## 10. Pass rates are 93% for those who complete the course\n\nAs long as the learner puts the effort in, they should pass — frame it honestly: the 93% is for learners who finish the course."
+      "body": "**Learn the 10 headline selling points of PFS — every salesperson must know them cold.**\n\n## 1. Speed of turnaround from booking to exam\n\nExams run 365 days a year, 24 hours a day, so a learner isn't waiting for months for a fixed sitting - useful for anyone working to a schedule\n\n## 2. Speed of results\n\nWe are registered with three major awarding bodies and can pick the fastest. VQA (formerly TQUK) is the quickest, with results in 1–6 working days, and we choose the board that gets the learner their result in time. Results can be in within just 2 working days.\n\n## 3. Track your progress with course access\n\nThe dashboard shows course progress, current level, revision time required, and the steps to becoming 'ExamReady', so learners always know where they stand.\n\n## 4. Ofqual regulated\n\nBecause the qualification is Ofqual regulated, it is accepted by universities, apprenticeships, and employers across the UK.\n\n## 5. Course flexibility — self-paced\n\nOnline with 24/7 access; we recommend around 50 hours of study but it can be done as quickly or slowly as the learner likes, from home.\n\n## 6. Price — lowest cost guaranteed\n\nWe offer the most competitive pricing on a like-for-like service, and significantly less than a real GCSE.\n\n## 7. Free resit — with a course and exam bundle booking\n\nThe course and exam bundle includes one free resit (a full resit for maths, a single component resit for English); exam only, course only and funded options do not.\n\n## 8. Free demo for course and exam, for those who need it\n\nA demo lets the learner see exactly what they're buying — course features and the exact system — which removed hesitation before they register.\n\n## 9. We work with universities and training providers across multiple sectors\n\nThis direct relationship is reassurance that our qualifications are known and accepted, not an unknown online certificate.\n\n## 10. Pass rates are 93% for those who complete the course\n\nAs long as the learner puts the effort in, they should pass — frame it honestly: the 93% is for learners who finish the course."
     },
     {
       "kind": "question",
@@ -201,11 +201,11 @@
       "options": [
         "With every booking, including exam only",
         "With the funded course",
-        "With a premium bundle booking",
+        "With a course and exam bundle booking",
         "Never"
       ],
       "answer": 2,
-      "feedback": "Selling point 7: the free resit comes with the premium bundle. Funded options are excluded from this, and the basic bundle does not include a resit.",
+      "feedback": "Selling point 7: the free resit comes with the course and exam bundle. Exam only, course only and funded options do not include one. (The basic and premium bundles were scrapped on 18 November 2026.)",
       "title": "Module 3 knowledge check, question 3"
     },
     {
@@ -231,7 +231,7 @@
         "Course flexibility - self paced"
       ],
       "answer": 1,
-      "feedback": "The free resit comes only with a premium bundle booking. The 10 selling points are: speed from booking to exam, speed of results, progress tracking, Ofqual regulated, self-paced flexibility, lowest cost guaranteed, free resit with a premium bundle, free demo, working directly with universities and training providers, and a 93% pass rate for those who complete the course.",
+      "feedback": "The free resit comes only with a course and exam bundle booking. The 10 selling points are: speed from booking to exam, speed of results, progress tracking, Ofqual regulated, self-paced flexibility, lowest cost guaranteed, free resit with a course and exam bundle, free demo, working directly with universities and training providers, and a 93% pass rate for those who complete the course.",
       "title": "Module 3 knowledge check, question 5"
     },
     {
@@ -333,7 +333,7 @@
     {
       "kind": "section",
       "title": "Module 5: Maths exam - Open Awards",
-      "body": "**How the Open Awards maths exam runs.**\n\n## Open Awards maths exam & rules\n\nThe Open Awards maths exam is a single 2-hour exam, sat online at home with a human invigilator present throughout. It's split into two sections: 30 minutes non-calculator, then 90 minutes with a calculator.\n\nFor the calculator section, the learner can either use their own calculator or the one provided on screen — both are allowed. Throughout the exam they can use pen and paper to work things out, but anything they want marked must be entered on screen; rough workings on paper won't be seen by the examiner. The pass mark is typically around 50–60%.\n\n## Results & invigilation\n\nOpen Awards results take 6–16 working days. That's slower than VQA (TQUK) (1–6 working days), so if a learner is working to a tight deadline, factor this in when choosing a board.\n\nHow the human invigilator works: Open Awards has a real person invigilating live for the whole exam. The learner receives their exam link on the day, joins, and the invigilator supervises them throughout in real time. It's worth flagging to learners who feel reassured by having a person present rather than being recorded."
+      "body": "**How the Open Awards maths exam runs.**\n\n## Open Awards maths exam & rules\n\nThe Open Awards maths exam is a single 2-hour exam, sat online at home with a human invigilator present throughout. It's split into two sections: 30 minutes non-calculator, then 90 minutes with a calculator.\n\nFor the calculator section, the learner can either use their own calculator or the one provided on screen — both are allowed. Throughout the exam they can use pen and paper to work things out, but anything they want marked must be entered on screen; rough workings on paper won't be seen by the examiner. The pass mark is typically around 50–60%.\n\n## Results & invigilation\n\nOpen Awards results take 6–16 working days. That's slower than VQA (formerly TQUK) (1–6 working days), so if a learner is working to a tight deadline, factor this in when choosing a board.\n\nHow the human invigilator works: Open Awards has a real person invigilating live for the whole exam. The learner receives their exam link on the day, joins, and the invigilator supervises them throughout in real time. It's worth flagging to learners who feel reassured by having a person present rather than being recorded."
     },
     {
       "kind": "question",
@@ -402,12 +402,12 @@
     },
     {
       "kind": "section",
-      "title": "Module 6: Maths exam - VQA (TQUK)",
-      "body": "**How the VQA (TQUK) maths exam runs — our default, fastest board.**\n\n## VQA (TQUK) maths exam & rules\n\nThe VQA (TQUK) maths exam is a single 2-hour exam made up of two sections, one calculator and one non-calculator. Unlike Open Awards, there is no time limit on each individual section, so the learner manages the full two hours across both as they wish. The pass mark is typically around 50–60%.\n\nThe learner cannot bring their own calculator; an on-screen calculator, protractor and ruler are all provided instead. For notes they are allowed just one piece of plain paper, along with an on-screen notes pop-up in the bottom left, which is not marked. Results come back in 1–6 working days, the fastest of any board. There are only three exam papers in a cycle before the next standardisation, so if a learner sits three times and still needs a resit, they either wait for the next cycle or change exam board.\n\n## Invigilation & exam set-up\n\nVQA (TQUK) uses an automated invigilator: the exam is recorded and reviewed afterwards, with no human present during the sitting. The learner receives their login and exam link by email from [exams@tquk.org](mailto:exams@tquk.org), not from us, so it's worth telling them to look out for it and check their spam folder. Chromebooks work fine for VQA (TQUK) exams, but we advise against Macs, which are often unreliable or not compatible."
+      "title": "Module 6: Maths exam - VQA (formerly TQUK)",
+      "body": "**How the VQA (formerly TQUK) maths exam runs — our default, fastest board.**\n\n## VQA maths exam & rules\n\nThe VQA maths exam is a single 2-hour exam made up of two sections, one calculator and one non-calculator. Unlike Open Awards, there is no time limit on each individual section, so the learner manages the full two hours across both as they wish. The pass mark is typically around 50–60%.\n\nThe learner cannot bring their own calculator; an on-screen calculator, protractor and ruler are all provided instead. For notes they are allowed just one piece of plain paper, along with an on-screen notes pop-up in the bottom left, which is not marked. Results come back in 1–6 working days, the fastest of any board. There are only three exam papers in a cycle before the next standardisation, so if a learner sits three times and still needs a resit, they either wait for the next cycle or change exam board.\n\n## Invigilation & exam set-up\n\nVQA uses an automated invigilator: the exam is recorded and reviewed afterwards, with no human present during the sitting. The learner receives their login and exam link by email from [exams@tquk.org](mailto:exams@tquk.org), not from us, so it's worth telling them to look out for it and check their spam folder. Chromebooks work fine for VQA exams, but we advise against Macs, which are often unreliable or not compatible."
     },
     {
       "kind": "question",
-      "question": "How is the TQUK maths exam structured?",
+      "question": "How is the VQA (formerly TQUK) maths exam structured?",
       "options": [
         "A fixed 30-minute non-calculator and 90-minute calculator split",
         "Two separate 1-hour papers on different days",
@@ -415,12 +415,12 @@
         "A single 90-minute calculator paper"
       ],
       "answer": 2,
-      "feedback": "TQUK maths is one 2-hour exam with two sections and no individual section time limit — unlike Open Awards, which fixes the split at 30/90.",
+      "feedback": "VQA maths is one 2-hour exam with two sections and no individual section time limit — unlike Open Awards, which fixes the split at 30/90.",
       "title": "Module 6 knowledge check, question 1"
     },
     {
       "kind": "question",
-      "question": "How is the TQUK exam invigilated?",
+      "question": "How is the VQA (formerly TQUK) exam invigilated?",
       "options": [
         "A human invigilator watches live throughout",
         "An automated invigilator records the exam for review afterwards, with no human present",
@@ -428,7 +428,7 @@
         "The learner attends a test centre"
       ],
       "answer": 1,
-      "feedback": "TQUK uses automated invigilation, recorded and reviewed afterwards — the key contrast with Open Awards' live human invigilator.",
+      "feedback": "VQA uses automated invigilation, recorded and reviewed afterwards — the key contrast with Open Awards' live human invigilator.",
       "title": "Module 6 knowledge check, question 2"
     },
     {
@@ -441,7 +441,7 @@
         "No calculator at all"
       ],
       "answer": 0,
-      "feedback": "TQUK does not allow the learner's own calculator; the calculator, protractor and ruler are all on screen. This differs from Open Awards, where a personal calculator is allowed.",
+      "feedback": "VQA (formerly TQUK) does not allow the learner's own calculator; the calculator, protractor and ruler are all on screen. This differs from Open Awards, where a personal calculator is allowed.",
       "title": "Module 6 knowledge check, question 3"
     },
     {
@@ -454,12 +454,12 @@
         "A whiteboard supplied by the invigilator"
       ],
       "answer": 2,
-      "feedback": "TQUK allows just one piece of plain paper, plus the bottom-left on-screen notes pop-up, which is not marked.",
+      "feedback": "VQA (formerly TQUK) allows just one piece of plain paper, plus the bottom-left on-screen notes pop-up, which is not marked.",
       "title": "Module 6 knowledge check, question 4"
     },
     {
       "kind": "question",
-      "question": "How quickly do TQUK results come back?",
+      "question": "How quickly do VQA (formerly TQUK) results come back?",
       "options": [
         "6–16 working days",
         "1–6 working days",
@@ -467,20 +467,20 @@
         "32 working days"
       ],
       "answer": 1,
-      "feedback": "TQUK is the fastest board at 1–6 working days.",
+      "feedback": "VQA is the fastest board at 1–6 working days.",
       "title": "Module 6 knowledge check, question 5"
     },
     {
       "kind": "question",
-      "question": "A learner has sat the TQUK exam three times in a cycle and still needs a resit. What are their options?",
+      "question": "A learner has sat the VQA (formerly TQUK) exam three times in a cycle and still needs a resit. What are their options?",
       "options": [
-        "Resit immediately with TQUK",
+        "Resit immediately with VQA",
         "Wait for the next cycle or change exam board",
         "Nothing — they can never resit",
         "They automatically pass on the fourth attempt"
       ],
       "answer": 1,
-      "feedback": "TQUK allows only three papers per cycle before standardisation; after that the learner waits for the next cycle or switches board.",
+      "feedback": "VQA allows only three papers per cycle before standardisation; after that the learner waits for the next cycle or switches board.",
       "title": "Module 6 knowledge check, question 6"
     },
     {
@@ -556,7 +556,7 @@
     {
       "kind": "section",
       "title": "Module 8: English Exam - Board Differences",
-      "body": "**Where Open Awards and TQUK differ on the SLC, dictionaries, paper, and results.**\n\n## Exam boards\n\nFor PFS English, we work with two exam boards: **Open Awards** and VQA (TQUK). A learner sits the same qualification either way, but the practical details differ between the two, and those details are exactly what customers ask about.\n\n## SLC day and time\n\nWith Open Awards the Level 2 SLC runs at 09:30 Monday to Friday. With VQA (TQUK) it runs later in the day, at 12:30, but only on Wednesdays and Fridays, and only subject to availability. So Open Awards gives the learner far more scheduling flexibility.\n\n## Dictionaries\n\nOpen Awards allows a standard Oxford dictionary for the reading section only — not a thesaurus and not a bilingual dictionary. TQUK also allows a dictionary for the reading section.\n\n## Paper and notes\n\nAn Open Awards learner can bring scrap paper. A VQA (TQUK) learner cannot do the same: they get one piece of plain paper for maths only, and none at all for English. In the TQUK English exam there's an on-screen notes pop-up instead, but anything written there is not marked.\n\n## Results\n\nOpen Awards takes 6 to 16 working days, counted after each component is sat. VQA (TQUK) is much quicker, returning results in 1 to 6 working days."
+      "body": "**Where Open Awards and VQA (formerly TQUK) differ on the SLC, dictionaries, paper, and results.**\n\n## Exam boards\n\nFor PFS English, we work with two exam boards: **Open Awards** and VQA. A learner sits the same qualification either way, but the practical details differ between the two, and those details are exactly what customers ask about.\n\n## SLC day and time\n\nWith Open Awards the Level 2 SLC runs at 09:30 Monday to Friday. With VQA it runs later in the day, at 12:30, but only on Wednesdays and Fridays, and only subject to availability. So Open Awards gives the learner far more scheduling flexibility.\n\n## Dictionaries\n\nOpen Awards allows a standard Oxford dictionary for the reading section only — not a thesaurus and not a bilingual dictionary. VQA also allows a dictionary for the reading section.\n\n## Paper and notes\n\nAn Open Awards learner can bring scrap paper. A VQA learner cannot do the same: they get one piece of plain paper for maths only, and none at all for English. In the VQA English exam there's an on-screen notes pop-up instead, but anything written there is not marked.\n\n## Results\n\nOpen Awards takes 6 to 16 working days, counted after each component is sat. VQA is much quicker, returning results in 1 to 6 working days."
     },
     {
       "kind": "question",
@@ -568,7 +568,7 @@
         "Weekends only"
       ],
       "answer": 0,
-      "feedback": "Open Awards Level 2 SLC runs 09:30 Mon-Fri; TQUK runs Wed & Fri 12:30.",
+      "feedback": "Open Awards Level 2 SLC runs 09:30 Mon-Fri; VQA (formerly TQUK) runs Wed & Fri 12:30.",
       "title": "Module 8 knowledge check, question 1"
     },
     {
@@ -586,7 +586,7 @@
     },
     {
       "kind": "question",
-      "question": "What can a learner bring for notes in a TQUK English exam?",
+      "question": "What can a learner bring for notes in a VQA (formerly TQUK) English exam?",
       "options": [
         "One piece of plain paper",
         "A printed dictionary",
@@ -594,39 +594,39 @@
         "No paper at all - only the on-screen notes pop-up, which is not marked"
       ],
       "answer": 3,
-      "feedback": "TQUK allows no paper for English; only the unmarked on-screen notes pop-up.",
+      "feedback": "VQA allows no paper for English; only the unmarked on-screen notes pop-up.",
       "title": "Module 8 knowledge check, question 3"
     },
     {
       "kind": "question",
-      "question": "Which board can a learner bring scrap paper to?",
+      "question": "Which board can a learner bring scrap paper to for English: Open Awards or VQA (formerly TQUK)?",
       "options": [
         "Both",
         "Neither",
         "Open Awards",
-        "TQUK"
+        "VQA"
       ],
       "answer": 2,
-      "feedback": "Open Awards allows scrap paper, TQUK is far more restricted.",
+      "feedback": "Open Awards allows scrap paper, VQA is far more restricted.",
       "title": "Module 8 knowledge check, question 4"
     },
     {
       "kind": "question",
-      "question": "A learner needs results fast. Which board should you recommend, based on timing alone?",
+      "question": "A learner needs results fast. Based on timing alone, which should you recommend: Open Awards or VQA (formerly TQUK)?",
       "options": [
-        "TQUK - 1-6 working days",
+        "VQA - 1-6 working days",
         "Open Awards - 6-16 working days",
         "Either - they're equivalent",
         "Recommend Pass My GCSE (PMG) instead"
       ],
       "answer": 0,
-      "feedback": "TQUK results (1-6 working days) are faster than Open Awards (6-16 working days).",
+      "feedback": "VQA results (1-6 working days) are faster than Open Awards (6-16 working days).",
       "title": "Module 8 knowledge check, question 5"
     },
     {
       "kind": "section",
       "title": "Module 9: City & Guilds",
-      "body": "**When (rarely) to use City & Guilds, and why we advise against it.**\n\n## City & Guilds\n\nAlongside Open Awards and VQA (TQUK), we are also registered with a third board for PFS: City & Guilds. The important thing to know up front is that we advise against using it. We only put a learner with City & Guilds if they specifically need it or ask for it by name — otherwise Open Awards or VQA (TQUK) will almost always serve them better.\n\n## Why we advise against it\n\nTwo reasons we steer away. First, the tech test: before sitting the exam the learner must book and pass a separate tech test (downloading software), then wait at least five working days, which delays everything. Second, results take up to 32 working days — far longer than Open Awards (6–16) or VQA (TQUK) (1–6).\n\n## Exam set-up\n\nA few facts for when a learner does choose it. Chromebooks cannot be used and dictionaries are not allowed; however, they can use their own scrap paper. The SLC has three tasks: a presentation on a familiar topic (own topic, signed off by admin), a discussion on an unfamiliar topic (given three options, chosen on the day), and a discussion in response to a short video. The SLC information is sent in an email 7 days before."
+      "body": "**When (rarely) to use City & Guilds, and why we advise against it.**\n\n## City & Guilds\n\nAlongside Open Awards and VQA (formerly TQUK), we are also registered with a third board for PFS: City & Guilds. The important thing to know up front is that we advise against using it. We only put a learner with City & Guilds if they specifically need it or ask for it by name — otherwise Open Awards or VQA will almost always serve them better.\n\n## Why we advise against it\n\nTwo reasons we steer away. First, the tech test: before sitting the exam the learner must book and pass a separate tech test (downloading software), then wait at least five working days, which delays everything. Second, results take up to 32 working days — far longer than Open Awards (6–16) or VQA (1–6).\n\n## Exam set-up\n\nA few facts for when a learner does choose it. Chromebooks cannot be used and dictionaries are not allowed; however, they can use their own scrap paper. The SLC has three tasks: a presentation on a familiar topic (own topic, signed off by admin), a discussion on an unfamiliar topic (given three options, chosen on the day), and a discussion in response to a short video. The SLC information is sent in an email 7 days before."
     },
     {
       "kind": "question",
@@ -683,7 +683,7 @@
     {
       "kind": "section",
       "title": "Module 10: Access Arrangements",
-      "body": "**Where evidence goes, how long each board needs, what each grants, and SLC exemption.**\n\n## How it works\n\nWe can apply directly with the exam board for extra requirements such as extra time, a reader, or a scribe. What is available differs by board. After booking, the learner sends their evidence to the exams team at [help@passfunctionalskills.co.uk](mailto:help@passfunctionalskills.co.uk) — for example a diagnostic letter, a doctor's letter, or an EHCP. The boards each need time to grant and apply the arrangements before the exam. VQA (TQUK) needs 6 working days and grants only 25% extra time. Open Awards needs 10 working days and offers all access arrangements. City & Guilds needs 20 working days and grants only 25% extra time.\n\n## SLC exemption (English)\n\nIn extreme circumstances a learner can be made exempt from the SLC component — for reasons beyond typical access arrangements, such as the learner being mute. This requires full medical evidence: a doctor's note is not accepted, but an EHCP is a good option. If approved, the certificate will state that the SLC element was not completed. We cannot guarantee that universities or courses will accept this, as it is decided case by case, though we have not yet had one refused."
+      "body": "**Where evidence goes, how long each board needs, what each grants, and SLC exemption.**\n\n## How it works\n\nWe can apply directly with the exam board for extra requirements such as extra time, a reader, or a scribe. What is available differs by board. After booking, the learner sends their evidence to the exams team at [help@passfunctionalskills.co.uk](mailto:help@passfunctionalskills.co.uk) — for example a diagnostic letter, a doctor's letter, or an EHCP. The boards each need time to grant and apply the arrangements before the exam. VQA (formerly TQUK) needs 6 working days and grants only 25% extra time. Open Awards needs 10 working days and offers all access arrangements. City & Guilds needs 20 working days and grants only 25% extra time.\n\n## SLC exemption (English)\n\nIn extreme circumstances a learner can be made exempt from the SLC component — for reasons beyond typical access arrangements, such as the learner being mute. This requires full medical evidence: a doctor's note is not accepted, but an EHCP is a good option. If approved, the certificate will state that the SLC element was not completed. We cannot guarantee that universities or courses will accept this, as it is decided case by case, though we have not yet had one refused."
     },
     {
       "kind": "question",
@@ -708,7 +708,7 @@
         "20 working days; 25% extra time only"
       ],
       "answer": 2,
-      "feedback": "OA needs 10 working days and can grant all arrangements (unlike TQUK/C&G, which give 25% extra time only).",
+      "feedback": "OA needs 10 working days and can grant all arrangements (unlike VQA (formerly TQUK)/C&G, which give 25% extra time only).",
       "title": "Module 10 knowledge check, question 2"
     },
     {
@@ -726,7 +726,7 @@
     },
     {
       "kind": "question",
-      "question": "TQUK and City & Guilds both grant which access arrangement only?",
+      "question": "VQA (formerly TQUK) and City & Guilds both grant which access arrangement only?",
       "options": [
         "25% extra time",
         "A reader and scribe",
@@ -734,7 +734,7 @@
         "All arrangements"
       ],
       "answer": 0,
-      "feedback": "TQUK and C&G grant only 25% extra time; OA grants all.",
+      "feedback": "VQA and C&G grant only 25% extra time; OA grants all.",
       "title": "Module 10 knowledge check, question 4"
     },
     {
@@ -753,16 +753,16 @@
     {
       "kind": "section",
       "title": "Module 11: Exam Boards Comparison Table",
-      "body": "**This is one of the most common knowledge gaps — learn it cold.**\n\n| Open Awards | VQA (TQUK) | City & Guilds |\n| --- | --- | --- |\n| 6–16 working day results | 6 working day results | 32 working day results |\n| Can bring own calculator | Can't bring own calculator | Can't bring own calculator |\n| Can use Chromebooks and Macs, but need to let admin know first | Can use Chromebooks, but typically not Macs | Can't use Chromebooks |\n| Human invigilator | Non-human invigilator | Human invigilator |\n| Link on the day of the exam | Link as soon as admin has registered the learner | Link any time up to 30 minutes before the exam |\n| Can bring scrap paper | Can only bring 1 piece of plain paper to a maths exam. None at all for English | Can use own scrap paper |\n| SLC human assessed, over Zoom | SLC human assessed, over Zoom | SLC human assessed, over Zoom |\n| Level 2 SLC run at 09:30 Monday to Friday | SLCs run on Wednesdays and Fridays at 12:30, depending on availability | SLCs run on Tuesdays and Thursdays, depending on availability |\n| Can use a dictionary for reading only | Can use a dictionary for reading | Can't use a dictionary |\n| All available access arrangements: 10 working days for approval | Only 25% extra time: 6 working days for approval | Only 25% extra time: 20 working days for approval |"
+      "body": "**This is one of the most common knowledge gaps — learn it cold.**\n\n| Open Awards | VQA (formerly TQUK) | City & Guilds |\n| --- | --- | --- |\n| 6–16 working day results | 6 working day results | 32 working day results |\n| Can bring own calculator | Can't bring own calculator | Can't bring own calculator |\n| Can use Chromebooks and Macs, but need to let admin know first | Can use Chromebooks, but typically not Macs | Can't use Chromebooks |\n| Human invigilator | Non-human invigilator | Human invigilator |\n| Link on the day of the exam | Link as soon as admin has registered the learner | Link any time up to 30 minutes before the exam |\n| Can bring scrap paper | Can only bring 1 piece of plain paper to a maths exam. None at all for English | Can use own scrap paper |\n| SLC human assessed, over Zoom | SLC human assessed, over Zoom | SLC human assessed, over Zoom |\n| Level 2 SLC run at 09:30 Monday to Friday | SLCs run on Wednesdays and Fridays at 12:30, depending on availability | SLCs run on Tuesdays and Thursdays, depending on availability |\n| Can use a dictionary for reading only | Can use a dictionary for reading | Can't use a dictionary |\n| All available access arrangements: 10 working days for approval | Only 25% extra time: 6 working days for approval | Only 25% extra time: 20 working days for approval |"
     },
     {
       "kind": "question",
-      "question": "Which board allows the learner to bring their own calculator?",
+      "question": "Which board allows the learner to bring their own calculator? Our boards are Open Awards, VQA (formerly TQUK) and City & Guilds.",
       "options": [
         "Open Awards",
-        "TQUK",
+        "VQA",
         "City & Guilds",
-        "Open Awards & TQUK"
+        "Open Awards & VQA"
       ],
       "answer": 0,
       "feedback": "Only Open Awards allows the learner's own calculator.",
@@ -770,28 +770,28 @@
     },
     {
       "kind": "question",
-      "question": "Which board uses a non-human (automated) invigilator?",
+      "question": "Which board uses a non-human (automated) invigilator? Our boards are Open Awards, VQA (formerly TQUK) and City & Guilds.",
       "options": [
         "Open Awards",
-        "TQUK",
+        "VQA",
         "City & Guilds",
         "None"
       ],
       "answer": 1,
-      "feedback": "TQUK uses a non-human invigilator; OA and C&G use human invigilators.",
+      "feedback": "VQA uses a non-human invigilator; OA and C&G use human invigilators.",
       "title": "Module 11 knowledge check, question 2"
     },
     {
       "kind": "question",
-      "question": "Which board cannot use a Chromebook?",
+      "question": "Which board cannot use a Chromebook? Our boards are Open Awards, VQA (formerly TQUK) and City & Guilds.",
       "options": [
         "Open Awards",
-        "TQUK",
+        "VQA",
         "City & Guilds",
         "All three"
       ],
       "answer": 2,
-      "feedback": "C&G can't use Chromebooks: OA and TQUK can (OA with notice to admin for Chromebooks and Macs; TQUK typically cannot use Macs).",
+      "feedback": "C&G can't use Chromebooks: OA and VQA can (OA with notice to admin for Chromebooks and Macs; VQA typically cannot use Macs).",
       "title": "Module 11 knowledge check, question 3"
     },
     {
@@ -804,38 +804,38 @@
         "As soon as admin register the learner"
       ],
       "answer": 1,
-      "feedback": "OA provides the link on the day; TQUK as soon as registered; C&G up to 30 minutes before.",
+      "feedback": "OA provides the link on the day; VQA (formerly TQUK) as soon as registered; C&G up to 30 minutes before.",
       "title": "Module 11 knowledge check, question 4"
     },
     {
       "kind": "question",
-      "question": "Which board allows no dictionary at all?",
+      "question": "Which board allows no dictionary at all? Our boards are Open Awards, VQA (formerly TQUK) and City & Guilds.",
       "options": [
         "Open Awards",
-        "TQUK",
+        "VQA",
         "City & Guilds",
         "None - all allow one"
       ],
       "answer": 2,
-      "feedback": "C&G allows no dictionary; OA and TQUK allow one for reading.",
+      "feedback": "C&G allows no dictionary; OA and VQA allow one for reading.",
       "title": "Module 11 knowledge check, question 5"
     },
     {
       "kind": "question",
-      "question": "What are the correct access arrangement approval times?",
+      "question": "What are the correct access arrangement approval times for Open Awards (OA), VQA (formerly TQUK) and City & Guilds (C&G)?",
       "options": [
-        "OA 10 working days, TQUK 6, C&G 20",
-        "OA 6 working days, TQUK 10, C&G 20",
-        "OA 20 working days, TQUK 6, C&G 10",
-        "OA 20 working days, TQUK 10, C&G 6"
+        "OA 10 working days, VQA 6, C&G 20",
+        "OA 6 working days, VQA 10, C&G 20",
+        "OA 20 working days, VQA 6, C&G 10",
+        "OA 20 working days, VQA 10, C&G 6"
       ],
       "answer": 0,
-      "feedback": "OA 10 days (all arrangements), TQUK 6 days (25% only), C&G 20 days (25% only).",
+      "feedback": "OA 10 days (all arrangements), VQA 6 days (25% only), C&G 20 days (25% only).",
       "title": "Module 11 knowledge check, question 6"
     },
     {
       "kind": "question",
-      "question": "What paper can a learner bring to a TQUK maths exam?",
+      "question": "What paper can a learner bring to a VQA (formerly TQUK) maths exam?",
       "options": [
         "Unlimited scrap paper",
         "One piece of plain paper (and none at all for English)",
@@ -843,26 +843,26 @@
         "Their own notes"
       ],
       "answer": 1,
-      "feedback": "TQUK maths allows one piece of plain paper; English allows none.",
+      "feedback": "VQA maths allows one piece of plain paper; English allows none.",
       "title": "Module 11 knowledge check, question 7"
     },
     {
       "kind": "question",
-      "question": "Which board runs the SLC on Tuesdays and Thursdays only?",
+      "question": "Which board runs the SLC on Tuesdays and Thursdays only? Our boards are Open Awards, VQA (formerly TQUK) and City & Guilds.",
       "options": [
         "Open Awards",
-        "TQUK",
+        "VQA",
         "City & Guilds",
         "None run on weekdays"
       ],
       "answer": 2,
-      "feedback": "C&G runs SLC Tues & Thurs; OA Mon-Fri 09:30; TQUK Wed & Fri 12:30.",
+      "feedback": "C&G runs SLC Tues & Thurs; OA Mon-Fri 09:30; VQA Wed & Fri 12:30.",
       "title": "Module 11 knowledge check, question 8"
     },
     {
       "kind": "section",
       "title": "Module 12: Resits",
-      "body": "**Cycle limits per board, component resits, credit transfer, and the supportive resit-call script and tone.**\n\n## Resits\n\nA learner can retake an exam at any point once they have the results from their previous attempt. How many times they can resit depends on the board. With VQA (TQUK) a learner can resit three times before the next cycle, while Open Awards and City & Guilds allow up to five attempts. After reaching that limit, the learner would need to change exam board if they wanted to retake again within that cycle.\n\n## Component resits\n\nWhat a learner has to resit depends on the subject. For maths, the learner must sit the whole exam again. For English, they only need to resit the components they have failed — they do not have to redo all three.\n\nEnglish also allows resit components to be taken with different boards, and we can organise a credit transfer to bring them together. The qualification is issued by whichever board holds the majority of the components. For example, if someone passed two components with Open Awards and one with City & Guilds, their qualification would come from Open Awards. One thing to watch: VQA (TQUK) will not issue a component certificate, and will only complete a credit transfer if they hold the majority, meaning two of the three components.\n\n## Resit-call tone\n\nThe tone of a resit call matters just as much as the timing. Resit calls are supportive, not salesy. Start by establishing the learner's situation and deadline, reassure them, and lead with support rather than a pitch. The learner has usually just had a setback, so the goal is to help them feel looked after, not sold to.\n\nIf a learner needs their results by a certain date, ask what that date is and work back from it, choosing a board whose result turnaround fits the deadline."
+      "body": "**Cycle limits per board, component resits, credit transfer, and the supportive resit-call script and tone.**\n\n## Resits\n\nA learner can retake an exam at any point once they have the results from their previous attempt. How many times they can resit depends on the board. With VQA (formerly TQUK) a learner can resit three times before the next cycle, while Open Awards and City & Guilds allow up to five attempts. After reaching that limit, the learner would need to change exam board if they wanted to retake again within that cycle.\n\n## Component resits\n\nWhat a learner has to resit depends on the subject. For maths, the learner must sit the whole exam again. For English, they only need to resit the components they have failed — they do not have to redo all three.\n\nEnglish also allows resit components to be taken with different boards, and we can organise a credit transfer to bring them together. The qualification is issued by whichever board holds the majority of the components. For example, if someone passed two components with Open Awards and one with City & Guilds, their qualification would come from Open Awards. One thing to watch: VQA will not issue a component certificate, and will only complete a credit transfer if they hold the majority, meaning two of the three components.\n\n## Resit-call tone\n\nThe tone of a resit call matters just as much as the timing. Resit calls are supportive, not salesy. Start by establishing the learner's situation and deadline, reassure them, and lead with support rather than a pitch. The learner has usually just had a setback, so the goal is to help them feel looked after, not sold to.\n\nIf a learner needs their results by a certain date, ask what that date is and work back from it, choosing a board whose result turnaround fits the deadline."
     },
     {
       "kind": "question",
@@ -878,15 +878,15 @@
     },
     {
       "kind": "question",
-      "question": "How many times can a learner resit with each board before needing to switch?",
+      "question": "How many times can a learner resit with Open Awards, VQA (formerly TQUK) and City & Guilds before needing to switch board?",
       "options": [
         "Three times with all three boards",
         "Five times with all three boards",
-        "Three times with TQUK, and up to five times with Open Awards or City & Guilds",
+        "Three times with VQA, and up to five times with Open Awards or City & Guilds",
         "Unlimited attempts with any board"
       ],
       "answer": 2,
-      "feedback": "TQUK allows three resits before the next cycle; Open Awards and City & Guilds allow up to five, after which the learner must change board.",
+      "feedback": "VQA allows three resits before the next cycle; Open Awards and City & Guilds allow up to five, after which the learner must change board.",
       "title": "Module 12 knowledge check, question 2"
     },
     {
@@ -935,10 +935,10 @@
     },
     {
       "kind": "question",
-      "question": "Which board offers Entry Level 3?",
+      "question": "Which board offers Entry Level 3? Our boards are Open Awards, VQA (formerly TQUK) and City & Guilds.",
       "options": [
         "Open Awards only",
-        "TQUK only",
+        "VQA only",
         "City & Guilds only",
         "All three"
       ],
@@ -961,9 +961,9 @@
     },
     {
       "kind": "question",
-      "question": "Is there an exam for Digital Skills?",
+      "question": "Is there an exam for Digital Skills? Our boards are Open Awards, VQA (formerly TQUK) and City & Guilds.",
       "options": [
-        "Yes, with TQUK",
+        "Yes, with VQA",
         "Yes, with Open Awards",
         "Yes, but only in November",
         "No - it is a course only"
@@ -1017,15 +1017,15 @@
     },
     {
       "kind": "question",
-      "question": "A learner has a tight deadline and asks which board will get their result back quickest. What do you recommend?",
+      "question": "A learner has a tight deadline and asks which board will get their result back quickest. What do you recommend? Our boards are Open Awards, VQA (formerly TQUK) and City & Guilds.",
       "options": [
         "Open Awards",
-        "TQUK",
+        "VQA",
         "City & Guilds",
         "It makes no difference which board they use"
       ],
       "answer": 1,
-      "feedback": "TQUK is the default and fastest board (1-6 working days); Open Awards takes 6-16 days, and City & Guilds can take up to 32 days.",
+      "feedback": "VQA is the default and fastest board (1-6 working days); Open Awards takes 6-16 days, and City & Guilds can take up to 32 days.",
       "title": "End of course assessment, part A, question 2"
     },
     {
@@ -1043,10 +1043,10 @@
     },
     {
       "kind": "question",
-      "question": "Which board lets a learner bring their own calculator?",
+      "question": "Which board lets a learner bring their own calculator? Our boards are Open Awards, VQA (formerly TQUK) and City & Guilds.",
       "options": [
         "Open Awards",
-        "TQUK",
+        "VQA",
         "City & Guilds",
         "All three"
       ],
@@ -1160,15 +1160,15 @@
     },
     {
       "kind": "question",
-      "question": "A learner has used all three of their TQUK attempts and still wants to try again that cycle. What happens next?",
+      "question": "A learner has used all three of their VQA (formerly TQUK) attempts and still wants to try again that cycle. What happens next?",
       "options": [
-        "They can keep resitting with TQUK indefinitely",
+        "They can keep resitting with VQA indefinitely",
         "They must change to a different exam board to keep going",
         "They automatically get a free pass",
         "They can never sit the exam again"
       ],
       "answer": 1,
-      "feedback": "TQUK allows three attempts before the cycle resets; Open Awards and City & Guilds allow up to five, after which the learner must switch board.",
+      "feedback": "VQA allows three attempts before the cycle resets; Open Awards and City & Guilds allow up to five, after which the learner must switch board.",
       "title": "End of course assessment, part B, question 5"
     },
     {
@@ -1186,15 +1186,15 @@
     },
     {
       "kind": "question",
-      "question": "A learner needs a scribe arranged. Which board can grant the full range of access arrangements, and how long does it need?",
+      "question": "A learner needs a scribe arranged. Which board can grant the full range of access arrangements, and how long does it need? Our boards are Open Awards, VQA (formerly TQUK) and City & Guilds.",
       "options": [
         "Open Awards — it offers all access arrangements and needs 10 working days",
-        "TQUK — it offers all arrangements and needs 6 working days",
+        "VQA — it offers all arrangements and needs 6 working days",
         "City & Guilds — it offers all arrangements and needs 20 working days",
         "Any board can grant a scribe instantly"
       ],
       "answer": 0,
-      "feedback": "Only Open Awards offers the full set of arrangements (10 working days); TQUK and City & Guilds grant 25% extra time only.",
+      "feedback": "Only Open Awards offers the full set of arrangements (10 working days); VQA and City & Guilds grant 25% extra time only.",
       "title": "End of course assessment, part B, question 7"
     },
     {
@@ -1264,15 +1264,15 @@
     },
     {
       "kind": "question",
-      "question": "A learner doesn't own a calculator and is worried about the maths exam. Which board removes that problem, and how?",
+      "question": "A learner doesn't own a calculator and is worried about the maths exam. Which board removes that problem, and how? Our boards are Open Awards, VQA (formerly TQUK) and City & Guilds.",
       "options": [
         "Open Awards, which lends out calculators",
         "City & Guilds, which has no calculator section",
-        "TQUK, which provides on-screen tools rather than allowing the learner's own calculator",
+        "VQA, which provides on-screen tools rather than allowing the learner's own calculator",
         "None — a personal calculator is always required"
       ],
       "answer": 2,
-      "feedback": "TQUK supplies on-screen tools and does not permit a personal calculator, so the learner needs nothing of their own.",
+      "feedback": "VQA supplies on-screen tools and does not permit a personal calculator, so the learner needs nothing of their own.",
       "title": "End of course assessment, part C, question 5"
     },
     {
@@ -1290,10 +1290,10 @@
     },
     {
       "kind": "question",
-      "question": "A learner asks how their Digital Skills work is marked and whether there's a final exam. What's accurate?",
+      "question": "A learner asks how their Digital Skills work is marked and whether there's a final exam. What's accurate? Our boards are Open Awards, VQA (formerly TQUK) and City & Guilds.",
       "options": [
         "Topic tests and the single mock are AI-marked (Dr Clive) with feedback and a model answer, and there is no exam, so no \"Exam Ready\" status",
-        "It is marked by a human examiner and ends in a TQUK exam",
+        "It is marked by a human examiner and ends in a VQA exam",
         "It is not marked at all",
         "It uses the same exam as FS maths"
       ],
@@ -1303,10 +1303,10 @@
     },
     {
       "kind": "question",
-      "question": "A learner says they'll be using a Chromebook to study and sit the exam. Which board should you steer them away from?",
+      "question": "A learner says they'll be using a Chromebook to study and sit the exam. Which board should you steer them away from? Our boards are Open Awards, VQA (formerly TQUK) and City & Guilds.",
       "options": [
         "Open Awards, because it bans Chromebooks",
-        "TQUK, because it requires a Chromebook",
+        "VQA, because it requires a Chromebook",
         "City & Guilds, because Chromebooks cannot be used",
         "None — all boards accept Chromebooks"
       ],

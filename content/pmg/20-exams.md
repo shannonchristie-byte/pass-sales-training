@@ -2,7 +2,7 @@ slug: pmg-exams
 title: Exams and booking
 service: pmg
 position: 20
-source: PMG sales processes and policies 10.12.24 (Google Doc, confirmed current 28 Oct 2026), 29 Oct 2026
+source: PMG sales processes and policies 10.12.24 (Google Doc, last changed 24 Nov 2026), checked 7 Dec 2026
 ---
 Exams are sat **in person at an exam centre** near the learner, on set dates: **May** and **November** (resits).
 
