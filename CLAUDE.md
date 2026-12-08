@@ -117,7 +117,7 @@ its second tab).
   the 7 Dec copy). TQUK is VQA (formerly TQUK); PFS and A Star sell exam only,
   course only, and course and exam. Discount codes page mirrors the B2C app.
   Pages refreshed from the policy docs. **Live pages change through
-  `updates*.json`** (`srccontent-refresh.js`): each names the pages, quiz
+  `updates\*.json`** (`src\content-refresh.js`): each names the pages, quiz
   questions and course items to replace from their files, plus any rename;
   applied once on start-up, old versions kept in history, pages unmarked as
   checked, changed quiz questions back to draft. Never crawl or bulk-fetch the
