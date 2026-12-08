@@ -263,7 +263,7 @@ async function kbHome(main) {
     </form>
     <h2>Prices</h2>
     <div class="tiles">
-      ${tile('#/kb/s?key=prices', 'Price list', 'Every price to quote, after the 20% sale', kb.pages.filter((p) => p.service && p.slug.endsWith('-prices')).length)}
+      ${tile('#/kb/s?key=prices', 'Price list', 'Every price to quote, for every service', kb.pages.filter((p) => p.service && p.slug.endsWith('-prices')).length)}
       <a class="tile" href="#/kb/worth"><div class="tile-title">What a sale is worth</div><div class="muted small">Stars for every product, from the B2C Sales app</div></a>
     </div>
     <h2>Services</h2>

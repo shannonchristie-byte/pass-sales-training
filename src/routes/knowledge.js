@@ -38,7 +38,7 @@ export const SECTIONS = [
 export const PRICE_LIST = {
   key: 'prices',
   name: 'Price list',
-  detail: 'Every price to quote, after the 20% sale, for every service',
+  detail: 'Every price to quote, for every service',
 };
 
 const MAX_BODY = 200_000;

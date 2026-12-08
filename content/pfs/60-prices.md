@@ -28,7 +28,7 @@ Online remote invigilation, results in 2-6 working days. Product pages: [Maths L
 - Before the sale: course £230; VQA BNCDL exams £269 (Level 2), £349 (Maths Level 1), £369 (English Level 1).
 - The bundle is called **Exam + Course (+ Free Resit)** on the website: 12 months' course access, the exam, and a free resit (the whole exam for maths, one component for English).
 
-> **To check:** the bundle costs exactly the exam plus course only (for example £215.20 + £184.00 = £399.20), so there is no saving in price on the website. The free resit is the extra value. Confirm what to say before promising the bundle is cheaper.
+The bundle costs the same as buying the course and exam separately: the benefit is that **you get the free resit** (Shannon, 8 Dec 2026).
 
 ## Entry Level 3
 

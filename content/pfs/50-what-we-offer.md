@@ -13,11 +13,10 @@ This is the option we want every learner on. On the website it's called **Exam +
 - The full course for **12 months**
 - The full exam
 - **One free resit**: the whole exam for maths, and one component for English
-- The learner saves money compared with buying the course and exam separately
+- The same price as buying the course and exam separately: the benefit is that **you get the free resit**
 
 To bring the price down, pick an exam date at the time of booking. The cheapest dates are 4 months ahead.
 
-> **To check:** the doc says the bundle saves money, but on its own figures (and on the website on 7 Dec 2026) the bundle costs the same as the course plus the exam bought separately. The free resit is the extra value. Confirm what to say before promising it's cheaper.
 
 ## 2. Course only
 

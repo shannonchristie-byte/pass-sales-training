@@ -14,11 +14,10 @@ On the website this is **Exam + Course**, marked best value.
 
 - The online course for **12 months**
 - The exam, on a date they pick now or on book now, choose the date later
+- **One free resit**
 To bring the price down, pick an exam date when booking. Use the calendar to find the cheapest date available.
 
-> **To check:** the old premium bundle included one free resit. Does the course and exam bundle include a free resit? Neither the policy doc nor the website says.
-
-> **To check:** is the bundle cheaper than buying the two separately? On 7 Dec 2026 the English page showed the exam from £149 and Exam + Course at £338, which is the same as £149 plus the £189 course.
+The bundle costs the same as buying the course and exam separately: the benefit is that **you get the free resit** (Shannon, 8 Dec 2026).
 
 ## 2. Course only
 

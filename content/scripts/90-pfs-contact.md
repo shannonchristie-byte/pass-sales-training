@@ -47,11 +47,9 @@ Answer anything they're unsure about, and stress how much support they'll get fr
 
 ## 5. The value of the bundle
 
-> "Like I mentioned, the bundle is the best option. Bought separately, the course and exam would come to more. With the bundle you get the full course for 12 months and the exam for less, and it includes a free resit, so if anything goes wrong on the day you have a safety net and don't pay again."
+> "Like I mentioned, the bundle is the best option. You get the full course for 12 months and the exam, and you get the benefit of the free resit, so if anything goes wrong on the day you have a safety net and don't pay again."
 
 Use today's prices from [PFS prices](#/kb/p?slug=pfs-prices).
-
-> **To check:** this line says the bundle costs less than buying the course and exam separately. On the PFS doc's figures and the website (7 Dec 2026), the bundle costs the same as the two bought separately; the free resit is the extra value. Confirm the wording before using "for less".
 
 ## 6. Close
 
