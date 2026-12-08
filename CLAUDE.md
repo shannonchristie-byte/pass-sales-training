@@ -113,11 +113,11 @@ its second tab).
 - **7 Dec 2026 changes:** the Price list (`#/kb/s?key=prices`: every service
   page whose slug ends "-prices", in service order) and What a sale is worth
   (`#/kb/worth`, from the B2C Sales app's `/api/training-feed/sales-reference`
-  via `srcsales-reference.js`, falling back to `srcsales-reference-snapshot.json`,
+  via `src\sales-reference.js`, falling back to `src\sales-reference-snapshot.json`,
   the 7 Dec copy). TQUK is VQA (formerly TQUK); PFS and A Star sell exam only,
   course only, and course and exam. Discount codes page mirrors the B2C app.
   Pages refreshed from the policy docs. **Live pages change through
-  `updates*.json`** (`srcntent-refresh.js`): each names the pages, quiz
+  `updates*.json`** (`srccontent-refresh.js`): each names the pages, quiz
   questions and course items to replace from their files, plus any rename;
   applied once on start-up, old versions kept in history, pages unmarked as
   checked, changed quiz questions back to draft. Never crawl or bulk-fetch the
