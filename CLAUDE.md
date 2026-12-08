@@ -117,11 +117,15 @@ its second tab).
   the 7 Dec copy). TQUK is VQA (formerly TQUK); PFS and A Star sell exam only,
   course only, and course and exam. Discount codes page mirrors the B2C app.
   Pages refreshed from the policy docs. **Live pages change through
-  `updates*.json`** (`srccontent-refresh.js`): each names the pages, quiz
+  `updates*.json`** (`srcntent-refresh.js`): each names the pages, quiz
   questions and course items to replace from their files, plus any rename;
   applied once on start-up, old versions kept in history, pages unmarked as
   checked, changed quiz questions back to draft. Never crawl or bulk-fetch the
   Pass websites (learned.md, 27 Oct): read a few pages by hand.
+- **8 Dec 2026 (Shannon):** the PFS and A Star course and exam bundle costs
+  the same as buying separately; its benefit is the free resit (never say it
+  is cheaper). A Star prices are the website prices, not a 20% sale price.
+  The B2C Sales app serves `/api/training-feed/sales-reference` (live).
 
 ## Working on it
 
